@@ -1,0 +1,23 @@
+<section wmPartial data-role="partial"  name="leftnav" type="leftnav"><ng-container >@if (compileContent) {
+    <p wmLabel #wm_label268="wmLabel"  name="label1" caption="My Account" class="small p font-medium text-muted" padding="24px 24px 0px 44px" type="p"></p>
+    <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  name="leftnavigation" type="pills" layout="stacked">
+        <li wmNavItem role="listitem"  name="list_dashboard">
+            <a wmAnchor #wm_anchor23="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor23.arialabel || (wm_anchor23.badgevalue ? wm_anchor23.caption + ' ' + wm_anchor23.badgevalue : wm_anchor23.caption) || null"  caption="Profile" name="dashboardLink" iconclass="wmn-person-circle"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="list_order">
+            <a wmAnchor #wm_anchor24="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor24.arialabel || (wm_anchor24.badgevalue ? wm_anchor24.caption + ' ' + wm_anchor24.badgevalue : wm_anchor24.caption) || null"  caption="Billing" name="orderLink" iconclass="wmn-billing"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="list_inventory">
+            <a wmAnchor #wm_anchor25="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor25.arialabel || (wm_anchor25.badgevalue ? wm_anchor25.caption + ' ' + wm_anchor25.badgevalue : wm_anchor25.caption) || null"  caption="Orders" name="inventoryLink" iconclass="wmn-receipt" click.event="Actions.goToPage_OrdersList.invoke()"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="list_support">
+            <a wmAnchor #wm_anchor26="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor26.arialabel || (wm_anchor26.badgevalue ? wm_anchor26.caption + ' ' + wm_anchor26.badgevalue : wm_anchor26.caption) || null"  caption="Security" name="supportLink" iconclass="wmn-security-lock"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="nav_item5">
+            <a wmAnchor #wm_anchor27="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor27.arialabel || (wm_anchor27.badgevalue ? wm_anchor27.caption + ' ' + wm_anchor27.badgevalue : wm_anchor27.caption) || null"  name="anchor5" iconclass="wmn-privacy" caption="Privacy"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="nav_item6">
+            <a wmAnchor #wm_anchor28="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor28.arialabel || (wm_anchor28.badgevalue ? wm_anchor28.caption + ' ' + wm_anchor28.badgevalue : wm_anchor28.caption) || null"  name="anchor6" iconclass="wmn-rewards" caption="Rewards"></a>
+        </li>
+    </ul>
+}</ng-container></section>

@@ -1,0 +1,366 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Activate Physical SIM Instructions" iconclass name="dialogPhysicalSimActivate" showheader="true" closable="false" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <ng-template #dialogFooter><div wmDialogFooter data-identfier="actions"  name="dialogactions1" show="true">
+            <div wmLinearLayout  direction="row" spacing="4" name="linearlayout3" padding="20px">
+                <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem8">
+                    <button wmButton #wm_button20="wmButton" [attr.aria-label]="wm_button20.arialabel || (wm_button20.badgevalue ? wm_button20.caption + ' ' + wm_button20.badgevalue : wm_button20.caption) || null"  class="btn-primary btn-block" caption="Done" click.event="closeDialog()" name="button2"></button>
+                </div>
+            </div>
+        </div></ng-template>
+        <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="URL" name="stvPhysicalSIMFeaturesList1" dataset.bind="Variables.stvPhysicalSIMFeatures.dataSet" navigation="None" datasource.bind="Variables.stvPhysicalSIMFeatures">
+            <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                <div wmLinearLayout  direction="row" spacing="8" name="linearlayout2" paddingtop="4px" paddingbottom="4px">
+                    <div wmLinearLayoutItem  name="linearlayoutitem4" horizontalalign="center">
+                        <span wmIcon  name="icon1" iconclass="fa fa-circle small" iconsize="6px"></span>
+                    </div>
+                    <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem5">
+                        <h5 wmLabel #wm_label59="wmLabel"  name="Name" caption.bind="item.feature" fontunit="em" class="h5 text-muted-3" margintop="-3px" type="h5"></h5>
+                    </div>
+                </div>
+            </ng-template>
+        </div>
+    </ng-template></div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Activate eSIM" iconclass name="dialogESIMActivate" showheader="true" closable="false" opened.event="dialogESIMActivateOpened($event, widget)" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <ng-template #dialogFooter><div wmDialogFooter data-identfier="actions"  name="dialogactions2" show="true">
+            <button wmButton #wm_button21="wmButton" [attr.aria-label]="wm_button21.arialabel || (wm_button21.badgevalue ? wm_button21.caption + ' ' + wm_button21.badgevalue : wm_button21.caption) || null"  class="btn-default" caption="Cancel" click.event="closeDialog()" name="button3"></button>
+            <button wmButton #wm_button22="wmButton" [attr.aria-label]="wm_button22.arialabel || (wm_button22.badgevalue ? wm_button22.caption + ' ' + wm_button22.badgevalue : wm_button22.caption) || null"  class="btn-primary" caption="Finish" type="button" name="buttonESIMFinish" disabled.bind="!Widgets.containerESIMFinish.show" click.event="Variables.svUpdateSimActivatedStatus.invoke()"></button>
+        </div></ng-template>
+        <div wmLayoutGrid  name="layoutgrid5">
+            <div wmLayoutGridRow  name="gridrow12">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn20"></div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow13">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn21">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="containerESIMInstructions">
+                        <div wmLayoutGrid  name="layoutgrid6">
+                            <div wmLayoutGridRow  name="gridrow14">
+                                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn22">
+                                    <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="URL" name="stvESIMFeaturesList1" dataset.bind="Variables.stvESIMFeatures.dataSet" navigation="None" datasource.bind="Variables.stvESIMFeatures">
+                                        <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                            <div wmContainer partialContainer wmSmoothscroll="false"  class="media-left" name="container4">
+                                                <span wmIcon  name="icon2" iconclass="fa fa-circle small"></span>
+                                            </div>
+                                            <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container5">
+                                                <p wmLabel #wm_label60="wmLabel"  name="Name" caption.bind="item.feature" fontunit="em" type="p"></p>
+                                            </div>
+                                        </ng-template>
+                                    </div>
+                                </div>
+                                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn23" horizontalalign="center">
+                                    <img wmPicture #wm_picture5="wmPicture" [alt]="wm_picture5.alttext" wmImageCache="true" [attr.aria-label]="wm_picture5.arialabel || 'Image'"  resizemode="contain" name="pictureESIMQRCode" click.event="pictureESIMQRCodeClick($event, widget)" picturesource="resources/images/imagelists/qrcode.svg" width="150" height="150">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow16">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn26">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="containerESIMDetection" click.event="containerESIMDetectionClick($event, widget)">
+                        <div wmLayoutGrid  name="layoutgrid7">
+                            <div wmLayoutGridRow  name="gridrow18">
+                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn28" horizontalalign="center">
+                                    <img wmPicture #wm_picture6="wmPicture" [alt]="wm_picture6.alttext" wmImageCache="true" [attr.aria-label]="wm_picture6.arialabel || 'Image'"  resizemode="contain" name="picture2" picturesource="resources/images/imagelists/successfull.svg" margintop="12px" marginbottom="8px">
+                                    <h3 wmLabel #wm_label61="wmLabel"  name="label20" caption="Detection Successful!" class="h3 font-semibold" marginbottom="20px" type="h3"></h3>
+                                </div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow20">
+                                <div wmLayoutGridColumn  columnwidth="1" name="gridcolumn24"></div>
+                                <div wmLayoutGridColumn  columnwidth="10" name="gridcolumn32" horizontalalign="center">
+                                    <p wmLabel #wm_label62="wmLabel"  name="label21" caption="Cellular Plan detected!" type="p"></p>
+                                    <h5 wmLabel #wm_label63="wmLabel"  caption="Activation is now in progress" name="label22" class="h5" type="h5"></h5>
+                                    <h5 wmLabel #wm_label64="wmLabel"  caption="Please do not cancel!" name="label23" class="h5" type="h5"></h5>
+                                </div>
+                                <div wmLayoutGridColumn  columnwidth="1" name="gridcolumn25"></div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow21">
+                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn33" horizontalalign="center">
+                                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container8" horizontalalign="right">
+                                        <div wmProgressBar  datavalue="63" name="progress_bar1" displayformat="9%" captionplacement="hidden" type="default" margintop="20px" marginbottom="0px"></div>
+                                        <p wmLabel #wm_label65="wmLabel"  name="label18_1" class="small text-muted" caption="63% complete" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow17">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn27">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="containerESIMFinish" show="false">
+                        <div wmLayoutGrid  name="layoutgrid8">
+                            <div wmLayoutGridRow  name="gridrow22">
+                                <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn34">
+                                    <img wmPicture #wm_picture7="wmPicture" [alt]="wm_picture7.alttext" wmImageCache="true" [attr.aria-label]="wm_picture7.arialabel || 'Image'"  resizemode="contain" picturesource="resources/images/imagelists/successfull.svg" name="picture3" margintop="12px" marginbottom="8px">
+                                    <h3 wmLabel #wm_label66="wmLabel"  caption="Activation Successful!" class="h3 font-semibold" name="label24" marginbottom="20px" type="h3"></h3>
+                                </div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow24">
+                                <div wmLayoutGridColumn  columnwidth="1" name="gridcolumn26_1"></div>
+                                <div wmLayoutGridColumn  columnwidth="10" horizontalalign="center" name="gridcolumn36">
+                                    <h5 wmLabel #wm_label67="wmLabel"  caption="Cellular Plan has been successfully added to your phone. You can now begin using your new service!" class="h5" name="label25" type="h5"></h5>
+                                </div>
+                                <div wmLayoutGridColumn  columnwidth="1" name="gridcolumn27_1"></div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow25">
+                                <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn37">
+                                    <div wmContainer partialContainer wmSmoothscroll="false"  horizontalalign="right" name="container9">
+                                        <div wmProgressBar  datavalue="100" displayformat="9%" captionplacement="hidden" type="default" name="progress_bar3" margintop="20px" marginbottom="0px"></div>
+                                        <p wmLabel #wm_label68="wmLabel"  class="small text-muted" caption="100% complete" name="label19" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </ng-template></div>
+    <div wmLayoutGrid  name="layoutgrid7_1">
+        <div wmLayoutGridRow  name="gridrow17_1">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn24_1">
+                <div wmList wmLiveActions  listclass="list-group" itemsperrow="xs-1 sm-2 md-3 lg-3" class="list-card orders" statehandler="URL" dataset.bind="Variables.svGetOrders.dataSet" navigation="None" name="list1" groupby="orderStatus.status" *wmShowInDevice="'md,lg'" datasource.bind="Variables.svGetOrders">
+                    <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                        <div wmCard  name="ContactCard">
+                            <div wmCardContent partialContainer  name="card_content1">
+                                <div wmLayoutGrid  name="layoutgrid2">
+                                    <div wmLayoutGridRow  name="gridrow2">
+                                        <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn2">
+                                            <h5 wmLabel #wm_label69="wmLabel"  name="label1" caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ?  item.broadbandOrders.broadbandPlan.name : item.orderType.type == &apos;Bring your own phone&apos; ? item.phoneOrders.phoneModel.name : item.phoneOrders.phoneVariant.phone.name" class="h5 font-bold" type="h5"></h5>
+                                            <h6 wmLabel #wm_label70="wmLabel"  caption="Bring your own phone" name="label18" class="h6 text-muted font-semibold" show.bind="item.orderType.type == &apos;Bring your own phone&apos;" margintop="0px" type="h6"></h6>
+                                            <h6 wmLabel #wm_label71="wmLabel"  caption="Broadband" class="h6 text-muted font-semibold" show.bind="item.orderType.type == &apos;Shop Broadbands&apos;" name="label49" margintop="0px" type="h6"></h6>
+                                        </div>
+                                        <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn3" horizontalalign="right">
+                                            <p wmLabel #wm_label72="wmLabel"  name="label2" caption.bind="item.createdAt | timeFromNow" class="small text-muted" type="p"></p>
+                                        </div>
+                                    </div>
+                                    <div wmLayoutGridRow  name="gridrow3">
+                                        <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn4">
+                                            <div wmContainer partialContainer wmSmoothscroll="false"  name="container10" class="panel no-border" backgroundcolor="rgba(230, 231, 239, 0.3)" padding="20px" marginbottom="8px">
+                                                <div wmLayoutGrid  name="layoutgrid7_2" columns="1">
+                                                    <div wmLayoutGridRow  name="gridrow20_1">
+                                                        <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn30">
+                                                            <div wmContainer partialContainer wmSmoothscroll="false"  name="container11" class="media-body">
+                                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container13">
+                                                                    <h5 wmLabel #wm_label73="wmLabel"  name="label3" caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.description : item.phoneOrders.phonePricePlan.name" class="h5 font-semibold inline" type="h5"></h5>
+                                                                    <h5 wmLabel #wm_label74="wmLabel"  caption.bind="item.phoneOrders.simType" name="labelSimType" show.bind="item.orderType.type != &apos;Shop Broadbands&apos;" class="h5 font-semibold inline border-left" paddingleft="12px" marginleft="12px" type="h5"></h5>
+                                                                </div>
+                                                                <p wmLabel #wm_label75="wmLabel"  name="label4" caption="OrderNo :" class="inline small font-medium text-muted" type="p"></p>
+                                                                <p wmLabel #wm_label76="wmLabel"  caption.bind="item.orderId" name="label8" class="inline small font-medium" type="p"></p>
+                                                            </div>
+                                                            <div wmContainer partialContainer wmSmoothscroll="false"  name="container12" class="media-right media-middle">
+                                                                <img wmPicture #wm_picture8="wmPicture" [alt]="wm_picture8.alttext" wmImageCache="true" [attr.aria-label]="wm_picture8.arialabel || 'Image'"  resizemode="contain" name="picture4" height="36" picturesource.bind="item.phoneOrders.simType == &quot;esim&quot; ? &quot;resources/images/imagelists/eSim.svg&quot; : &quot;resources/images/imagelists/sim.svg&quot;" show.bind="item.orderType.type != &apos;Shop Broadbands&apos;">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div wmLayoutGridRow  name="gridrow21_2" paddingtop="12px">
+                                                        <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn31">
+                                                            <p wmLabel #wm_label77="wmLabel"  name="label5" caption.bind="item.orderStatus.status == &apos;Order Placed&apos; ? &quot;Expected Delivery Date : &quot; : &quot;Delivered on : &quot;" class="inline small font-medium text-muted" type="p"></p>
+                                                            <p wmLabel #wm_label78="wmLabel"  caption.bind="item.deliveryDate | timeFromNow" class="inline small font-semibold" name="label20_1" type="p"></p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div wmLayoutGridRow  name="gridrow5">
+                                        <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn7">
+                                            <a wmAnchor #wm_anchor6="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor6.arialabel || (wm_anchor6.badgevalue ? wm_anchor6.caption + ' ' + wm_anchor6.badgevalue : wm_anchor6.caption) || null"  name="anchor1" caption="How to Activate SIM?" show.bind="item.phoneOrders.simType == &apos;physical&apos;" click.event="Widgets.dialogPhysicalSimActivate.open()" margintop="24px"></a>
+                                        </div>
+                                        <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn8" horizontalalign="right">
+                                            <h2 wmLabel #wm_label79="wmLabel"  name="label7" caption.bind="(item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.price : item.phoneOrders.price) | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 font-semibold" type="h2"></h2>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div wmCardFooter  name="card_footer1" class="flex">
+                                <button wmButton #wm_button23="wmButton" [attr.aria-label]="wm_button23.arialabel || (wm_button23.badgevalue ? wm_button23.caption + ' ' + wm_button23.badgevalue : wm_button23.caption) || null"  class="btn-primary" caption="View Order Details" type="button" name="button1"></button>
+                                <button wmButton #wm_button24="wmButton" [attr.aria-label]="wm_button24.arialabel || (wm_button24.badgevalue ? wm_button24.caption + ' ' + wm_button24.badgevalue : wm_button24.caption) || null"  class="btn-primary outline" caption="Activate SIM" type="button" name="button5" show.bind="item.phoneOrders.simType == &apos;esim&apos; &amp;&amp; !item.phoneOrders.isSimActivated" click.event="Widgets.dialogESIMActivate.open()"></button>
+                            </div>
+                        </div>
+                    </ng-template>
+                </div>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow18_1">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn26_2">
+                <div wmTabs #wm_tabs_ref_1="wmTabs"  type="static" statehandler="URL" name="tabs1" *wmShowInDevice="'xs,sm'">
+                    <div wmTabPane  partialContainer  name="tabpane1" title="Pending" wm-navigable-element="true" role="tabpanel">
+                        <div wmList wmLiveActions  listclass="list-group" itemsperrow="xs-1 sm-2 md-3 lg-3" class="list-card orders" statehandler="URL" dataset.bind="Variables.svGetPendingOrders.dataSet" navigation="None" name="list4" datasource.bind="Variables.svGetPendingOrders">
+                            <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                <div wmCard  name="card2" class="order-card">
+                                    <div wmCardContent partialContainer  name="card_content2" class="order-content">
+                                        <div wmLayoutGrid  name="layoutgrid8_1">
+                                            <div wmLayoutGridRow  name="gridrow19" paddingright="5px" paddingleft="5px">
+                                                <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn28_1" class="col-xs-6">
+                                                    <h4 wmLabel #wm_label80="wmLabel"  caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ?  item.broadbandOrders.broadbandPlan.name : item.orderType.type == &apos;Bring your own phone&apos; ? item.phoneOrders.phoneModel.name : item.phoneOrders.phoneVariant.phone.name" class="h4 font-bold" name="label21_1" type="h4"></h4>
+                                                    <h6 wmLabel #wm_label81="wmLabel"  caption="Bring your own phone" class="h6 text-muted-2 font-medium" show.bind="item.orderType.type == &apos;Bring your own phone&apos;" name="label22_1" margintop="0px" type="h6"></h6>
+                                                    <h6 wmLabel #wm_label82="wmLabel"  caption="Broadband" class="h6 text-muted-2 font-medium" show.bind="item.orderType.type == &apos;Shop Broadbands&apos;" name="label38_1" margintop="0px" type="h6"></h6>
+                                                </div>
+                                                <div wmLayoutGridColumn  columnwidth="5" horizontalalign="right" name="gridcolumn29" class="col-xs-6">
+                                                    <h6 wmLabel #wm_label83="wmLabel"  caption.bind="item.createdAt | timeFromNow" class="h6 text-muted" name="label23_1" type="h6"></h6>
+                                                </div>
+                                            </div>
+                                            <div wmLayoutGridRow  name="gridrow20_2">
+                                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn30_1" class="col-xs-12">
+                                                    <div wmContainer partialContainer wmSmoothscroll="false"  class="panel no-border" name="container14" margintop="5px" marginbottom="5px">
+                                                        <div wmLayoutGrid  name="layoutgrid14">
+                                                            <div wmLayoutGridRow  name="gridrow35">
+                                                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn50" horizontalalign="left" class="col-xs-12">
+                                                                    <h5 wmLabel #wm_label84="wmLabel"  caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.description : item.phoneOrders.phonePricePlan.name" class="h5 font-semibold" name="label24_1" fontsize="14" marginbottom="4px" type="h5"></h5>
+                                                                </div>
+                                                            </div>
+                                                            <div wmLayoutGridRow  name="gridrow36">
+                                                                <div wmLayoutGridColumn  columnwidth="9" name="gridcolumn52" horizontalalign="left" class="col-xs-9">
+                                                                    <p wmLabel #wm_label85="wmLabel"  caption="OrderNo :" class="font-medium text-muted-2" name="label26" fontsize="12" type="p"></p>
+                                                                    <p wmLabel #wm_label86="wmLabel"  caption.bind="item.orderId" class="font-medium" name="label27" fontsize="12" marginleft="4px" type="p"></p>
+                                                                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container18" width="100%" margintop="10px">
+                                                                        <p wmLabel #wm_label87="wmLabel"  caption.bind="Widgets.list1.currentItem.orderStatus.status == &apos;Order Placed&apos; ? &quot;Expected Delivery Date : &quot; : &quot;Delivered on : &quot;" class="font-medium text-muted-2" name="label28" width="100%" fontsize="12" type="p"></p>
+                                                                        <p wmLabel #wm_label88="wmLabel"  caption.bind="item.deliveryDate | timeFromNow" class="font-semibold" name="label29" fontsize="12" width="100%" type="p"></p>
+                                                                    </div>
+                                                                </div>
+                                                                <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn53" horizontalalign="right" class="col-xs-3">
+                                                                    <img wmPicture #wm_picture9="wmPicture" [alt]="wm_picture9.alttext" wmImageCache="true" [attr.aria-label]="wm_picture9.arialabel || 'Image'"  resizemode="contain" height="36" picturesource.bind="item.phoneOrders.simType == &quot;esim&quot; ? &quot;resources/images/imagelists/eSim.png&quot; : &quot;resources/images/imagelists/sim.png&quot;" name="picture5" show.bind="item.orderType.type != &apos;Shop Broadbands&apos;">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div wmLayoutGridRow  name="gridrow23" paddingtop="4px">
+                                                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn33_1" class="col-xs-6">
+                                                    <a wmAnchor #wm_anchor7="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor7.arialabel || (wm_anchor7.badgevalue ? wm_anchor7.caption + ' ' + wm_anchor7.badgevalue : wm_anchor7.caption) || null"  caption="How to Activate SIM?" show.bind="item.phoneOrders.simType == &apos;physical&apos;" click.event="Widgets.dialogPhysicalSimActivate.open()" name="anchor2" margintop="14px"></a>
+                                                </div>
+                                                <div wmLayoutGridColumn  columnwidth="6" horizontalalign="right" name="gridcolumn34_1" class="col-xs-6">
+                                                    <h2 wmLabel #wm_label89="wmLabel"  caption.bind="(item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.price : item.phoneOrders.price) | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 font-semibold" name="label30" type="h2"></h2>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div wmCardFooter  class="flex" name="card_footer2">
+                                        <button wmButton #wm_button25="wmButton" [attr.aria-label]="wm_button25.arialabel || (wm_button25.badgevalue ? wm_button25.caption + ' ' + wm_button25.badgevalue : wm_button25.caption) || null"  class="select-btn btn-block" caption="View Order Details" type="button" name="button6" margin="5px"></button>
+                                        <button wmButton #wm_button26="wmButton" [attr.aria-label]="wm_button26.arialabel || (wm_button26.badgevalue ? wm_button26.caption + ' ' + wm_button26.badgevalue : wm_button26.caption) || null"  class="btn-primary outline btn-block" caption="Activate SIM" type="button" show.bind="item.phoneOrders.simType == &apos;esim&apos; &amp;&amp; !item.phoneOrders.isSimActivated" click.event="Widgets.dialogActivateEsimMoile.open();button7Click($event, widget, item, currentItemWidgets)" name="button7" margin="5px"></button>
+                                    </div>
+                                </div>
+                            </ng-template>
+                        </div>
+                    </div>
+                    <div wmTabPane  partialContainer  name="tabpane2" title="Delivered" wm-navigable-element="true" role="tabpanel">
+                        <div wmList wmLiveActions  listclass="list-group" itemsperrow="xs-1 sm-2 md-3 lg-3" class="list-card orders" statehandler="URL" dataset.bind="Variables.svGetDeliveredOrders.dataSet" navigation="None" name="list5" datasource.bind="Variables.svGetDeliveredOrders">
+                            <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                <div wmCard  name="card3" class="order-card">
+                                    <div wmCardContent partialContainer  name="card_content3" class="order-card-content">
+                                        <div wmLayoutGrid  name="layoutgrid12">
+                                            <div wmLayoutGridRow  name="gridrow30">
+                                                <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn43" class="col-xs-6">
+                                                    <h5 wmLabel #wm_label90="wmLabel"  caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ?  item.broadbandOrders.broadbandPlan.name : item.orderType.type == &apos;Bring your own phone&apos; ? item.phoneOrders.phoneModel.name : item.phoneOrders.phoneVariant.phone.name" class="h5 font-bold" name="label39" type="h5"></h5>
+                                                    <h6 wmLabel #wm_label91="wmLabel"  caption="Bring your own phone" class="h6 text-muted font-semibold" show.bind="item.orderType.type == &apos;Bring your own phone&apos;" name="label40" margintop="0px" type="h6"></h6>
+                                                    <h6 wmLabel #wm_label92="wmLabel"  caption="Broadband" class="h6 text-muted font-semibold" show.bind="item.orderType.type == &apos;Shop Broadbands&apos;" name="label41" margintop="0px" type="h6"></h6>
+                                                </div>
+                                                <div wmLayoutGridColumn  columnwidth="5" horizontalalign="right" name="gridcolumn44" class="col-xs-6">
+                                                    <p wmLabel #wm_label93="wmLabel"  caption.bind="item.createdAt | timeFromNow" class="small text-muted" name="label42" type="p"></p>
+                                                </div>
+                                            </div>
+                                            <div wmLayoutGridRow  name="gridrow31" class="col-xs-12">
+                                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn45">
+                                                    <div wmContainer partialContainer wmSmoothscroll="false"  class="panel no-border" name="container22" margintop="5px" marginbottom="5px">
+                                                        <div wmLayoutGrid  name="layoutgrid15">
+                                                            <div wmLayoutGridRow  name="gridrow38">
+                                                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn56" horizontalalign="left" class="col-xs-12">
+                                                                    <h5 wmLabel #wm_label94="wmLabel"  caption.bind="item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.description : item.phoneOrders.phonePricePlan.name" class="h5 font-semibold inline" name="label43" type="h5"></h5>
+                                                                </div>
+                                                            </div>
+                                                            <div wmLayoutGridRow  name="gridrow40">
+                                                                <div wmLayoutGridColumn  columnwidth="9" name="gridcolumn60" horizontalalign="left" class="col-xs-9">
+                                                                    <p wmLabel #wm_label95="wmLabel"  caption="OrderNo :" class="inline small font-medium text-muted" width="100%" name="label44" type="p"></p>
+                                                                    <p wmLabel #wm_label96="wmLabel"  caption.bind="item.orderId" class="inline small font-medium" name="label45" type="p"></p>
+                                                                </div>
+                                                                <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn61" horizontalalign="right" class="col-xs-3">
+                                                                    <img wmPicture #wm_picture10="wmPicture" [alt]="wm_picture10.alttext" wmImageCache="true" [attr.aria-label]="wm_picture10.arialabel || 'Image'"  resizemode="contain" height="36" picturesource.bind="item.phoneOrders.simType == &quot;esim&quot; ? &quot;resources/images/imagelists/eSim.svg&quot; : &quot;resources/images/imagelists/sim.svg&quot;" show.bind="item.orderType.type != &apos;Shop Broadbands&apos;" name="picture8">
+                                                                </div>
+                                                            </div>
+                                                            <div wmLayoutGridRow  name="gridrow39">
+                                                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn58" horizontalalign="left" class="col-xs-12">
+                                                                    <p wmLabel #wm_label97="wmLabel"  caption.bind="Widgets.list1.currentItem.orderStatus.status == &apos;Order Placed&apos; ? &quot;Expected Delivery Date : &quot; : &quot;Delivered on : &quot;" class="inline small font-medium text-muted" width="100%" name="label46" type="p"></p>
+                                                                    <p wmLabel #wm_label98="wmLabel"  caption.bind="item.deliveryDate | timeFromNow" class="inline small font-semibold" name="label47" type="p"></p>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div wmLayoutGridRow  name="gridrow34">
+                                                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn48" class="col-xs-6">
+                                                    <a wmAnchor #wm_anchor8="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor8.arialabel || (wm_anchor8.badgevalue ? wm_anchor8.caption + ' ' + wm_anchor8.badgevalue : wm_anchor8.caption) || null"  caption="How to Activate SIM?" show.bind="item.phoneOrders.simType == &apos;physical&apos;" click.event="Widgets.dialogPhysicalSimActivate.open()" name="anchor3" margintop="24px"></a>
+                                                </div>
+                                                <div wmLayoutGridColumn  columnwidth="6" horizontalalign="right" name="gridcolumn49" class="col-xs-6">
+                                                    <h2 wmLabel #wm_label99="wmLabel"  caption.bind="(item.orderType.type == &apos;Shop Broadbands&apos; ? item.broadbandOrders.broadbandPlan.price : item.phoneOrders.price) | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 font-semibold" name="label48" type="h2"></h2>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div wmCardFooter  class="flex" name="card_footer3"></div>
+                                </div>
+                            </ng-template>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Activate eSim" iconclass name="dialogActivateEsimMoile" opened.event="dialogActivateEsimMoileOpened($event, widget)" closable="false" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <ng-template #dialogFooter><div wmDialogFooter data-identfier="actions"  name="dialogactions3">
+            <div wmLinearLayout  direction="row" spacing="12" name="linearlayout1" padding="20px">
+                <div wmLinearLayoutItem  name="linearlayoutitem1" flexgrow="1">
+                    <button wmButton #wm_button27="wmButton" [attr.aria-label]="wm_button27.arialabel || (wm_button27.badgevalue ? wm_button27.caption + ' ' + wm_button27.badgevalue : wm_button27.caption) || null"  class="btn-default btn-block" caption="Cancel" click.event="closeDialog()" name="button8"></button>
+                </div>
+                <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem2">
+                    <button wmButton #wm_button28="wmButton" [attr.aria-label]="wm_button28.arialabel || (wm_button28.badgevalue ? wm_button28.caption + ' ' + wm_button28.badgevalue : wm_button28.caption) || null"  class="btn-primary btn-block" caption="Finish" type="button" name="button9" disabled.bind="!Widgets.containerActivationFinishMobile.show" click.event="button9Click($event, widget)"></button>
+                </div>
+            </div>
+        </div></ng-template>
+        <div wmContainer partialContainer wmSmoothscroll="false"  click.event="containerEsimDetectionMobileClick($event, widget)" name="containerEsimDetectionMobile">
+            <div wmLayoutGrid  name="layoutgrid11">
+                <div wmLayoutGridRow  name="gridrow26">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn37_1">
+                        <img wmPicture #wm_picture11="wmPicture" [alt]="wm_picture11.alttext" wmImageCache="true" [attr.aria-label]="wm_picture11.arialabel || 'Image'"  resizemode="contain" picturesource="resources/images/imagelists/sucess.png" name="picture6" height="82px" margintop="12px" marginbottom="8px">
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow27">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn39">
+                        <h3 wmLabel #wm_label100="wmLabel"  caption="Detection Successful!" class="h3 font-semibold" name="label34" textalign="center" marginbottom="20px" type="h3"></h3>
+                        <h4 wmLabel #wm_label101="wmLabel"  caption="Cellular Plan “AT&amp;T Plus Plan” detected! Installation is now in progress." name="label35" width="100%" textalign="center" class="h4 text-muted-3" type="h4"></h4>
+                        <h4 wmLabel #wm_label102="wmLabel"  caption="Please do not cancel!" class="h4 text-muted-3 font-semibold" name="label37" textalign="center" width="100%" margintop="3px" type="h4"></h4>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow28">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="right" name="gridcolumn41">
+                        <div wmProgressBar  datavalue="63" displayformat="9%" captionplacement="hidden" type="default" name="progress_bar3_1" width="63%" height="4px" margintop="30px" marginbottom="10px"></div>
+                        <h6 wmLabel #wm_label103="wmLabel"  class="h6 text-muted-3" caption="63% complete" name="label38" fontstyle="italic" type="h6"></h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div wmContainer partialContainer wmSmoothscroll="false"  name="containerActivationFinishMobile" show="false">
+            <div wmLayoutGrid  name="layoutgrid11_1">
+                <div wmLayoutGridRow  name="gridrow27_1">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn38_1">
+                        <img wmPicture #wm_picture12="wmPicture" [alt]="wm_picture12.alttext" wmImageCache="true" [attr.aria-label]="wm_picture12.arialabel || 'Image'"  resizemode="contain" picturesource="resources/images/imagelists/sucess.png" name="picture7" height="82px" margintop="12px" marginbottom="8px">
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow28_1">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="center" name="gridcolumn40_1">
+                        <h3 wmLabel #wm_label104="wmLabel"  caption="Activation Successful!" class="h3 font-semibold" name="label35_1" width="100%" textalign="center" marginbottom="20px" type="h3"></h3>
+                        <h4 wmLabel #wm_label105="wmLabel"  caption="Cellular Plan has been successfully added to your phone. You can now begin using your new service!" name="label36_1" width="100%" textalign="center" class="h4 text-muted-3" type="h4"></h4>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow29">
+                    <div wmLayoutGridColumn  columnwidth="12" horizontalalign="right" name="gridcolumn42">
+                        <div wmProgressBar  datavalue="100" displayformat="9%" captionplacement="hidden" type="default" name="progress_bar4" width="100%" height="4px" margintop="30px" marginbottom="10px"></div>
+                        <h6 wmLabel #wm_label106="wmLabel"  class="h6 text-muted-3" caption="100% complete" name="label37_1" fontstyle="italic" type="h6"></h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </ng-template></div>
+}</ng-container></div>

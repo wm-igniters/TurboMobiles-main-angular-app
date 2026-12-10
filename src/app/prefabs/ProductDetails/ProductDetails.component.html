@@ -1,0 +1,106 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="layoutgrid1">
+        <div wmLayoutGridRow  name="gridrow2">
+            <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn3">
+                <section wmPrefab redrawable data-role="prefab"  prefabname="ProductPictorialView" name="ProductPictorialView1" productcolorid.bind="Widgets.listPhoneColorsMobile ? Widgets.listPhoneColorsMobile.selecteditem.id : Widgets.GetPhoneColorsList1.selecteditem.id" class="panel"></section>
+            </div>
+            <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn4" class="spacing-left-md">
+                <div wmLayoutGrid  name="layoutgrid3" columns="1">
+                    <div wmLayoutGridRow  name="gridrow11">
+                        <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn14">
+                            <div wmTabs #wm_tabs_ref_2="wmTabs"  type="static" statehandler="URL" name="tabs1">
+                                <div wmTabPane  partialContainer  name="tabpaneOverview" title="Overview" wm-navigable-element="true" role="tabpanel">
+                                    <div wmLayoutGrid  name="layoutgrid2">
+                                        <div wmLayoutGridRow  name="gridrow3">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn5">
+                                                <h2 wmLabel #wm_label141="wmLabel"  name="labelCompanyAndModal" caption.bind="(Variables.wsGetProductDetails.dataSet.company ? Variables.wsGetProductDetails.dataSet.company : &apos;&apos;) +&apos; &apos;+ (Variables.wsGetProductDetails.dataSet.name ? Variables.wsGetProductDetails.dataSet.name : &apos;&apos;)" class="h2 font-bold" marginbottom="12px" type="h2"></h2>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow11">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn13_1">
+                                                <h5 wmLabel #wm_label142="wmLabel"  name="labelPrice" caption="Price" class="h5 text-muted" *wmShowInDevice="'md,lg'" margintop="24px" marginbottom="0px" type="h5"></h5>
+                                                <h2 wmLabel #wm_label143="wmLabel"  name="labelPriceVal" caption.bind="Variables.wsGetProductVariantDetails.dataSet.content[$i].price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 font-semibold" *wmShowInDevice="'md,lg'" margintop="0px" type="h2"></h2>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow4">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn7">
+                                                <h5 wmLabel #wm_label144="wmLabel"  name="labelColors" caption="Colors" class="h5 text-muted" margintop="20px" type="h5"></h5>
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container3_1" display="inline-block" *wmShowInDevice="'md,lg'">
+                                                    <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item  my-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list color-list" statehandler="URL" name="GetPhoneColorsList1" dataset.bind="Variables.wsGetProductDetails.dataSet.phoneColorses" navigation="None" selectfirstitem="true" direction="horizontal" nodatamessage *wmShowInDevice="'md,lg'" datasource.bind="Variables.wsGetProductDetails">
+                                                        <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                                            <div wmContainer partialContainer wmSmoothscroll="false"  class="color-indicator" name="container3" conditionalstyle.bind="{&apos;background-color&apos; : item.color.hexcode}"></div>
+                                                        </ng-template>
+                                                    </div>
+                                                </div>
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container5" *wmShowInDevice="'xs,sm'">
+                                                    <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item  my-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list color-list" statehandler="URL" dataset.bind="Variables.wsGetProductDetails.dataSet.phoneColorses" navigation="None" selectfirstitem="true" direction="horizontal" nodatamessage *wmShowInDevice="'xs,sm'" name="listPhoneColorsMobile" datasource.bind="Variables.wsGetProductDetails">
+                                                        <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                                            <div wmContainer partialContainer wmSmoothscroll="false"  class="color-indicator" backgroundcolor.bind="item.color.hexcode" name="container4_1" width="32px" height="32px" margin="5px 2px"></div>
+                                                        </ng-template>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow5">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn9">
+                                                <h5 wmLabel #wm_label145="wmLabel"  name="labelCapacity" caption="Storage" class="h5 text-muted" margintop="20px" type="h5"></h5>
+                                                <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list chip-list" statehandler="URL" dataset.bind="Variables.wsGetProductDetails.dataSet.phoneStorageSizeses" navigation="None" name="listPhoneStorage" direction="horizontal" selectfirstitem="true" nodatamessage *wmShowInDevice="'all'" datasource.bind="Variables.wsGetProductDetails">
+                                                    <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container4" class="storage">
+                                                            <p wmLabel #wm_label146="wmLabel"  name="Name" caption.bind="item.storageSizes.size" fontunit="px" class="storage-label" type="p"></p>
+                                                        </div>
+                                                    </ng-template>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow13">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn16">
+                                                <h5 wmLabel #wm_label147="wmLabel"  name="labelInsurance" caption="Insurance" class="h5 text-muted" margintop="20px" type="h5"></h5>
+                                                <h5 wmLabel #wm_label148="wmLabel"  name="labelInsuranceDesc" caption="Insurance Description" class="h5" margintop="0px" marginbottom="10px" type="h5"></h5>
+                                                <div wmSwitch #wm_switch1="wmSwitch" role="group" [attr.aria-label]="wm_switch1.arialabel || 'Switch choose options'"  datavalue="Add insurance" name="switch1" dataset="Add insurance, Don&apos;t Add Insurance" class="insurance-btn" ngModel></div>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow6">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn10">
+                                                <h5 wmLabel #wm_label149="wmLabel"  name="labelSim" caption="SIM" class="h5 text-muted" margintop="20px" marginbottom="0px" type="h5"></h5>
+                                                <h5 wmLabel #wm_label150="wmLabel"  name="labelSimDesc" caption="Bothe physical &amp; eSIMS are supported in this device" class="h5" margintop="0px" type="h5"></h5>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow7">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn11"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div wmTabPane  partialContainer  name="tabpaneFeatures" title="Features" wm-navigable-element="true" role="tabpanel"></div>
+                                <div wmTabPane  partialContainer  name="tabpaneSpecs" title="Specs" wm-navigable-element="true" role="tabpanel"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div wmLayoutGridRow  name="gridrow12">
+                        <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn15">
+                            <button wmButton #wm_button33="wmButton" [attr.aria-label]="wm_button33.arialabel || (wm_button33.badgevalue ? wm_button33.caption + ' ' + wm_button33.badgevalue : wm_button33.caption) || null"  class="btn-primary btn-block" caption="Continue" type="button" name="buttonContinue" click.event="buttonContinueClick($event, widget)" *wmShowInDevice="'md,lg'"></button>
+                        </div>
+                        <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn18"></div>
+                    </div>
+                    <div wmLayoutGridRow  name="gridrow13_1" class="sticky-footer">
+                        <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn18_2">
+                            <div wmLinearLayout  direction="row" spacing="4" name="linearlayout1" class="footer-fixed-bottom" verticalalign="center" *wmShowInDevice="'xs,sm'" padding="20px">
+                                <div wmLinearLayoutItem  name="linearlayoutitem1" flexgrow="1">
+                                    <h2 wmLabel #wm_label151="wmLabel"  caption.bind="Variables.wsGetProductVariantDetails.dataSet.content[$i].price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 font-semibold" *wmShowInDevice="'xs,sm'" name="label11" margintop="0px" marginbottom="0px" type="h2"></h2>
+                                </div>
+                                <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem2" horizontalalign="right">
+                                    <button wmButton #wm_button34="wmButton" [attr.aria-label]="wm_button34.arialabel || (wm_button34.badgevalue ? wm_button34.caption + ' ' + wm_button34.badgevalue : wm_button34.caption) || null"  class="btn-transparent" caption="Back" type="button" name="button3" click.event="button3Click($event, widget)" marginright="20px" paddingright="0px" paddingleft="0px"></button>
+                                    <button wmButton #wm_button35="wmButton" [attr.aria-label]="wm_button35.arialabel || (wm_button35.badgevalue ? wm_button35.caption + ' ' + wm_button35.badgevalue : wm_button35.caption) || null"  class="btn-primary buy-btn" caption="Buy" type="button" name="button2" *wmShowInDevice="'xs,sm'" click.event="button2Click($event, widget)"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div wmLayoutGridRow  name="gridrow11_1">
+        <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn13"></div>
+        <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn14_1"></div>
+    </div>
+}</ng-container></div>

@@ -1,0 +1,221 @@
+{
+  "serviceDefs" : {
+    "FlankerAPI_AddOnCategoryController_patchAddOnCategory" : {
+      "id" : "FlankerAPI_AddOnCategoryController_patchAddOnCategory",
+      "crudOperationId" : "FlankerAPI.AddOnCategoryController",
+      "service" : "FlankerAPI",
+      "controller" : "AddOnCategoryController",
+      "operationType" : null,
+      "type" : "com.wavemaker.turbomobiles.FlankerAPI.AddOnCategory",
+      "wmServiceOperationInfo" : {
+        "name" : "FlankerAPI_AddOnCategoryController_patchAddOnCategory",
+        "methodType" : "patch",
+        "relativePath" : "/FlankerAPI/flanker_db/AddOnCategory/{id}",
+        "directPath" : null,
+        "httpMethod" : "patch",
+        "parameters" : [ {
+          "name" : "id",
+          "parameterType" : "path",
+          "required" : true,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "AddOnCategory",
+          "parameterType" : "body",
+          "required" : true,
+          "type" : "com.wavemaker.flankerapis.flanker_db.AddOnCategory",
+          "readOnly" : false,
+          "contentType" : null
+        } ],
+        "definitions" : {
+          "com.wavemaker.turbomobiles.FlankerAPI.AddOnCategory" : [ {
+            "name" : "name",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.String",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "id",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.Integer",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "icon",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.String",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "isActive",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.Boolean",
+            "readOnly" : false,
+            "contentType" : null
+          } ]
+        },
+        "produces" : null,
+        "consumes" : null,
+        "proxySettings" : {
+          "web" : true,
+          "mobile" : true,
+          "withCredentials" : false
+        },
+        "securityDefinitions" : [ ]
+      }
+    },
+    "FlankerAPI_CustomerController_createCustomer" : {
+      "id" : "FlankerAPI_CustomerController_createCustomer",
+      "crudOperationId" : "FlankerAPI.CustomerController",
+      "service" : "FlankerAPI",
+      "controller" : "CustomerController",
+      "operationType" : "create",
+      "type" : "com.wavemaker.turbomobiles.FlankerAPI.Customer",
+      "wmServiceOperationInfo" : {
+        "name" : "FlankerAPI_CustomerController_createCustomer",
+        "methodType" : "post",
+        "relativePath" : "/FlankerAPI/flanker_db/Customer",
+        "directPath" : null,
+        "httpMethod" : "post",
+        "parameters" : [ {
+          "name" : "Customer",
+          "parameterType" : "body",
+          "required" : true,
+          "type" : "com.wavemaker.flankerapis.flanker_db.Customer",
+          "readOnly" : false,
+          "contentType" : null
+        } ],
+        "definitions" : {
+          "com.wavemaker.turbomobiles.FlankerAPI.Customer" : [ {
+            "name" : "name",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.String",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "password",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.String",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "id",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.Integer",
+            "readOnly" : false,
+            "contentType" : null
+          }, {
+            "name" : "email",
+            "parameterType" : null,
+            "required" : false,
+            "type" : "java.lang.String",
+            "readOnly" : false,
+            "contentType" : null
+          } ]
+        },
+        "produces" : null,
+        "consumes" : null,
+        "proxySettings" : {
+          "web" : true,
+          "mobile" : true,
+          "withCredentials" : false
+        },
+        "securityDefinitions" : [ ]
+      }
+    },
+    "FlankerAPI_AddOnCategoryController_filterAddOnCategories" : {
+      "id" : "FlankerAPI_AddOnCategoryController_filterAddOnCategories",
+      "crudOperationId" : "FlankerAPI.AddOnCategoryController",
+      "service" : "FlankerAPI",
+      "controller" : "AddOnCategoryController",
+      "operationType" : null,
+      "type" : "com.wavemaker.turbomobiles.FlankerAPI.Page",
+      "wmServiceOperationInfo" : {
+        "name" : "FlankerAPI_AddOnCategoryController_filterAddOnCategories",
+        "methodType" : "post",
+        "relativePath" : "/FlankerAPI/flanker_db/AddOnCategory/filter",
+        "directPath" : null,
+        "httpMethod" : "post",
+        "parameters" : [ {
+          "name" : "q",
+          "parameterType" : "query",
+          "required" : false,
+          "type" : "java.lang.String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "page",
+          "parameterType" : "query",
+          "required" : false,
+          "type" : "String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "size",
+          "parameterType" : "query",
+          "required" : false,
+          "type" : "String",
+          "readOnly" : false,
+          "contentType" : null
+        }, {
+          "name" : "sort",
+          "parameterType" : "query",
+          "required" : false,
+          "type" : "String",
+          "readOnly" : false,
+          "contentType" : null
+        } ],
+        "definitions" : { },
+        "produces" : null,
+        "consumes" : [ "application/x-www-form-urlencoded" ],
+        "proxySettings" : {
+          "web" : true,
+          "mobile" : true,
+          "withCredentials" : false
+        },
+        "securityDefinitions" : [ ]
+      }
+    },
+    "FlankerAPI_PhoneVariantController_getPhoneVariant" : {
+      "id" : "FlankerAPI_PhoneVariantController_getPhoneVariant",
+      "crudOperationId" : "FlankerAPI.PhoneVariantController",
+      "service" : "FlankerAPI",
+      "controller" : "PhoneVariantController",
+      "operationType" : null,
+      "type" : "com.wavemaker.turbomobiles.FlankerAPI.PhoneVariant",
+      "wmServiceOperationInfo" : {
+        "name" : "FlankerAPI_PhoneVariantController_getPhoneVariant",
+        "methodType" : "get",
+        "relativePath" : "/FlankerAPI/flanker_db/PhoneVariant/{id}",
+        "directPath" : null,
+        "httpMethod" : "get",
+        "parameters" : [ {
+          "name" : "id",
+          "parameterType" : "path",
+          "required" : true,
+          "type" : "java.lang.Integer",
+          "readOnly" : false,
+          "contentType" : null
+        } ],
+        "definitions" : { },
+        "produces" : null,
+        "consumes" : null,
+        "proxySettings" : {
+          "web" : true,
+          "mobile" : true,
+          "withCredentials" : false
+        },
+        "securityDefinitions" : [ ]
+      }
+    }
+  },
+  "securityDefinitions" : null
+}

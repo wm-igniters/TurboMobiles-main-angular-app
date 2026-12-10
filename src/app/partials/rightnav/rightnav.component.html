@@ -1,0 +1,13 @@
+<section wmPartial data-role="partial"  name="rightnav" type="rightnav"><ng-container >@if (compileContent) {
+    <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  name="rightnav" type="pills" layout="stacked">
+        <li wmNavItem role="listitem"  name="list_task">
+            <a wmAnchor #wm_anchor29="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor29.arialabel || (wm_anchor29.badgevalue ? wm_anchor29.caption + ' ' + wm_anchor29.badgevalue : wm_anchor29.caption) || null"  caption="Tasks" name="taskLink"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="list_directory">
+            <a wmAnchor #wm_anchor30="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor30.arialabel || (wm_anchor30.badgevalue ? wm_anchor30.caption + ' ' + wm_anchor30.badgevalue : wm_anchor30.caption) || null"  caption="Directory" name="directoryLink"></a>
+        </li>
+        <li wmNavItem role="listitem"  name="list_people">
+            <a wmAnchor #wm_anchor31="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor31.arialabel || (wm_anchor31.badgevalue ? wm_anchor31.caption + ' ' + wm_anchor31.badgevalue : wm_anchor31.caption) || null"  caption="People" name="peopleLink"></a>
+        </li>
+    </ul>
+}</ng-container></section>

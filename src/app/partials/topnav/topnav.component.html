@@ -1,0 +1,20 @@
+<section wmPartial data-role="partial"  name="topnav" type="topnav"><ng-container >@if (compileContent) {
+    <nav wmNavbar data-element-type="wmNavbar" role="navigation" >
+        <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  name="leftTopLinks" type="navbar" class="navbar-left">
+            <li wmNavItem role="listitem"  name="list_home">
+                <a wmAnchor #wm_anchor32="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor32.arialabel || (wm_anchor32.badgevalue ? wm_anchor32.caption + ' ' + wm_anchor32.badgevalue : wm_anchor32.caption) || null"  caption="Home" name="homeLink" iconclass="wi wi-home" click.event="Actions.goToPage_Main.invoke()"></a>
+            </li>
+            <li wmNavItem role="listitem"  name="list_services">
+                <a wmAnchor #wm_anchor33="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor33.arialabel || (wm_anchor33.badgevalue ? wm_anchor33.caption + ' ' + wm_anchor33.badgevalue : wm_anchor33.caption) || null"  caption="Order" name="orderLink" iconclass="wi wi-list"></a>
+            </li>
+        </ul>
+        <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  name="rightTopLinks" type="navbar" class="navbar-right">
+            <li wmNavItem role="listitem"  name="list_help">
+                <a wmAnchor #wm_anchor34="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor34.arialabel || (wm_anchor34.badgevalue ? wm_anchor34.caption + ' ' + wm_anchor34.badgevalue : wm_anchor34.caption) || null"  caption="Help" name="helpLink" iconclass="wi wi-help-outline"></a>
+            </li>
+            <li wmNavItem role="listitem"  name="list_logout">
+                <a wmAnchor #wm_anchor35="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor35.arialabel || (wm_anchor35.badgevalue ? wm_anchor35.caption + ' ' + wm_anchor35.badgevalue : wm_anchor35.caption) || null"  caption="Logout" name="logoutLink" iconclass="wi wi-sign-out" click.event="Actions.logoutAction.invoke()"></a>
+            </li>
+        </ul>
+    </nav>
+}</ng-container></section>

@@ -1,0 +1,70 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item col-xs-12 col-sm-4 col-md-4 col-lg-4" template="true" template-name="Contact List" itemsperrow="xs-1 sm-3 md-3 lg-3" class="media-list active-list plans-list" datafield="All Fields" statehandler="none" name="pricePlanListList2" dataset.bind="Variables.wsPricePlansList.dataSet.content" navigation="Scroll" direction="horizontal" render.event="pricePlanListList2Render(widget, $data)" datasource.bind="Variables.wsPricePlansList">
+        <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+            <div wmContainer partialContainer wmSmoothscroll="false"  name="container5" class="plan-header" *wmShowInDevice="'xs,sm'">
+                <h5 wmLabel #wm_label123="wmLabel"  name="label8" class="h5 text-uppercase font-semibold text-muted-2" caption.bind="item.name" *wmShowInDevice="'xs,sm'" marginbottom="8px" type="h5"></h5>
+                <div wmLinearLayout  direction="row" spacing="4" name="linearlayout2" verticalalign="bottom" *wmShowInDevice="'xs,sm'" padding="0px">
+                    <div wmLinearLayoutItem  name="linearlayoutitem4" flexgrow="1">
+                        <h1 wmLabel #wm_label124="wmLabel"  name="label9" caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h1 font-semibold" marginbottom="-10px" type="h1"></h1>
+                    </div>
+                    <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem5" horizontalalign="right">
+                        <p wmLabel #wm_label125="wmLabel"  name="label10" caption="Taxes &amp; Fees included" class="small text-muted-3" fontsize="13" margintop="10px" marginbottom="0px" type="p"></p>
+                    </div>
+                </div>
+            </div>
+            <div wmContainer partialContainer wmSmoothscroll="false"  *wmShowInDevice="'md,lg'" name="container6_1" class="plan-header">
+                <p wmLabel #wm_label126="wmLabel"  class="text-uppercase font-bold text-muted" caption.bind="item.name" *wmShowInDevice="'md,lg'" name="label19" marginbottom="8px" type="p"></p>
+                <h1 wmLabel #wm_label127="wmLabel"  caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h1 font-semibold" name="label20" margintop="-8px" marginbottom="-8px" type="h1"></h1>
+                <p wmLabel #wm_label128="wmLabel"  caption="Taxes &amp; Fees included" class="small text-muted" name="label21" margintop="0px" type="p"></p>
+            </div>
+            <div wmContainer partialContainer wmSmoothscroll="false"  name="container6" class="plan-body">
+                <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="none" name="List1" dataset.bind="item.phonePricePlanFeatureses" navigation="None" disableitem="true" datasetboundexpr="Widgets.pricePlanListList2.currentItem.phonePricePlanFeatureses">
+                    <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                        <div wmLayoutGrid  name="layoutgrid8">
+                            <div wmLayoutGridRow  name="gridrow25">
+                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn26" paddingbottom="8px">
+                                    <div wmLinearLayout  direction="row" spacing="8" name="linearlayout3_1" verticalalign="center" padding="0px">
+                                        <div wmLinearLayoutItem  name="linearlayoutitem5_1">
+                                            <img wmPicture #wm_picture15="wmPicture" [alt]="wm_picture15.alttext" wmImageCache="true" [attr.aria-label]="wm_picture15.arialabel || 'Image'"  resizemode="contain" width="24px" height="24px" picturesource.bind="item.category == &quot;Network&quot; ? &quot;resources/images/imagelists/network.png&quot; : &quot;resources/images/imagelists/travel.png&quot;" name="picture2" pictureplaceholder="resources/images/imagelists/network.png">
+                                        </div>
+                                        <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem6_1">
+                                            <h4 wmLabel #wm_label129="wmLabel"  name="label12" caption.bind="item.category" class="h4 inline font-semibold" type="h4"></h4>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow27">
+                                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn28">
+                                    <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="none" name="List1_1" dataset.bind="item.planFeatures" navigation="None" disableitem="true" datasetboundexpr="Widgets.List1.currentItem.planFeatures">
+                                        <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                            <div wmLinearLayout  direction="row" spacing="8" name="linearlayout3" horizontalalign="left" verticalalign="top" *wmShowInDevice="'xs,sm'" padding="0px">
+                                                <div wmLinearLayoutItem  name="linearlayoutitem6" horizontalalign="center" padding="1px 0px 0px 0px">
+                                                    <img wmPicture #wm_picture16="wmPicture" [alt]="wm_picture16.alttext" wmImageCache="true" [attr.aria-label]="wm_picture16.arialabel || 'Image'"  resizemode="contain" name="picture1" width="20px" height="20px" picturesource="resources/images/imagelists/check-circle.png">
+                                                </div>
+                                                <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem7" horizontalalign="left">
+                                                    <h5 wmLabel #wm_label130="wmLabel"  name="label5" caption.bind="item.value" class="h5 text-muted-3 max-text" margin="4px 0px 0px 0px" type="h5"></h5>
+                                                </div>
+                                            </div>
+                                            <div wmContainer partialContainer wmSmoothscroll="false"  name="container9" *wmShowInDevice="'md,lg'">
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container7_1" class="media-left">
+                                                    <span wmIcon  name="icon1" iconclass="fa fa-circle small"></span>
+                                                </div>
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container8" class="media-body">
+                                                    <p wmLabel #wm_label131="wmLabel"  caption.bind="item.value" class="text-muted" name="label9_1" margin="4px 0px 0px 0px" type="p"></p>
+                                                </div>
+                                            </div>
+                                        </ng-template>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ng-template>
+                </div>
+            </div>
+            <div wmContainer partialContainer wmSmoothscroll="false"  name="container7" class="plan-footer" margintop="20px">
+                <button wmButton #wm_button29="wmButton" [attr.aria-label]="wm_button29.arialabel || (wm_button29.badgevalue ? wm_button29.caption + ' ' + wm_button29.badgevalue : wm_button29.caption) || null"  class="btn-secondary select-btn btn-block" caption.bind="&quot;Select &quot; + item.name" type="button" name="buttonSelectPlan" click.event="buttonSelectPlanClick($event, widget, item, currentItemWidgets)" iconclass="wi wi-add"></button>
+                <button wmButton #wm_button30="wmButton" [attr.aria-label]="wm_button30.arialabel || (wm_button30.badgevalue ? wm_button30.caption + ' ' + wm_button30.badgevalue : wm_button30.caption) || null"  class="btn-secondary outline select-btn btn-block" caption.bind="&quot;Remove &quot; + item.name" type="button" name="buttonRemovePlan" click.event="buttonRemovePlanClick($event, widget, item, currentItemWidgets)" show="false" iconclass="wi wi-minus"></button>
+            </div>
+        </ng-template>
+    </div>
+}</ng-container></div>

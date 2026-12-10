@@ -1,0 +1,48 @@
+<section wmPartial data-role="partial"  name="header" type="header"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="headerlayout">
+        <div wmLayoutGridRow  name="headerrow">
+            <div wmLayoutGridColumn  name="headerleft" verticalalign="middle" columnwidth="3" horizontalalign="left">
+                <img wmPicture #wm_picture30="wmPicture" [alt]="wm_picture30.alttext" wmImageCache="true" [attr.aria-label]="wm_picture30.arialabel || 'Image'"  resizemode="contain" name="picture1" cursor="pointer" click.event="Actions.goToPage_Home.invoke()" pictureplaceholder="resources/images/logos/your-logo.png" picturesource="resources/images/logos/logo.svg">
+            </div>
+            <div wmLayoutGridColumn  columnwidth="5" name="headercenter" horizontalalign="center">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="container1" display="inline-block">
+                    <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  type="pills" autoclose="outsideClick" name="nav1">
+                        <li wmNavItem role="listitem"  name="nav_item1">
+                            <div wmMenu dropdown  caption.bind="appLocale.l_Shop" autoclose="always" name="menuShop" iconclass type="anchor" dataset.bind="Variables.stvMenuItems.dataSet.shop" itemlabel="name" itemicon="icon" itemlink="link" datasource.bind="Variables.stvMenuItems"></div>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item2">
+                            <div wmMenu dropdown  caption.bind="appLocale.l_myAccount" autoclose="always" name="menuMyAccount" iconclass type="anchor" dataset.bind="Variables.stvMenuItems.dataSet.myaccount" itemlabel="name" itemicon="icon" itemlink="link" datasource.bind="Variables.stvMenuItems"></div>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item3" show="false">
+                            <div wmMenu dropdown  caption.bind="appLocale.l_aboutUs" autoclose="outsideClick" name="menuAboutUs" iconclass type="anchor" dataset.bind="Variables.stvMenuItems.dataSet.aboutus" datasource.bind="Variables.stvMenuItems"></div>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item4" show="false">
+                            <div wmMenu dropdown  caption.bind="appLocale.l_support" autoclose="outsideClick" name="menuSupport" iconclass type="anchor" dataset.bind="Variables.stvMenuItems.dataSet.support" datasource.bind="Variables.stvMenuItems"></div>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item8_1">
+                            <a wmAnchor #wm_anchor15="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor15.arialabel || (wm_anchor15.badgevalue ? wm_anchor15.caption + ' ' + wm_anchor15.badgevalue : wm_anchor15.caption) || null"  name="anchorAboutUs" iconclass caption.bind="appLocale.l_aboutUs"></a>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item10">
+                            <a wmAnchor #wm_anchor16="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor16.arialabel || (wm_anchor16.badgevalue ? wm_anchor16.caption + ' ' + wm_anchor16.badgevalue : wm_anchor16.caption) || null"  name="anchorSupport" iconclass caption.bind="appLocale.l_support"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div wmLayoutGridColumn  name="headerright" horizontalalign="right" verticalalign="middle" columnwidth="4">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="container2" display="inline-block">
+                    <ul wmNav data-element-type="wmNav" data-role="page-header" role="list"  type="pills" autoclose="outsideClick" name="nav2" class="nav-separator">
+                        <li wmNavItem role="listitem"  name="nav_item6">
+                            <a wmAnchor #wm_anchor17="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor17.arialabel || (wm_anchor17.badgevalue ? wm_anchor17.caption + ' ' + wm_anchor17.badgevalue : wm_anchor17.caption) || null"  name="anchorStoreLocator" iconclass="wmn-location" caption.bind="appLocale.l_storeLocator"></a>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item7">
+                            <a wmAnchor #wm_anchor18="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor18.arialabel || (wm_anchor18.badgevalue ? wm_anchor18.caption + ' ' + wm_anchor18.badgevalue : wm_anchor18.caption) || null"  name="anchor7" iconclass="wmn-cart" caption.bind="appLocale.l_cart"></a>
+                        </li>
+                        <li wmNavItem role="listitem"  name="nav_item8">
+                            <a wmAnchor #wm_anchor19="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor19.arialabel || (wm_anchor19.badgevalue ? wm_anchor19.caption + ' ' + wm_anchor19.badgevalue : wm_anchor19.caption) || null"  name="anchor8" iconclass="wmn-user-circle" caption click.event="Actions.logoutAction.invoke()"></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+}</ng-container></section>

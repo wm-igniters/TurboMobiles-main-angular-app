@@ -1,0 +1,50 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="layoutgrid1">
+        <div wmLayoutGridRow  name="gridrow1">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                <div wmLinearLayout  direction="row" spacing="4" name="linearlayout1" show="false" *wmShowInDevice="'md,lg'">
+                    <div wmLinearLayoutItem  name="linearlayoutitem1">
+                        <div wmList wmLiveActions  listclass="list-group" template="true" template-name="Business Card" itemsperrow="xs-1 sm-1 md-1 lg-1" class="list-card thumbnail-list" statehandler="URL" name="GetProductPicturesList1" dataset.bind="Variables.wsGetProductPictures.dataSet" navigation="None" selectfirstitem="true" direction="vertical" datasource.bind="Variables.wsGetProductPictures">
+                            <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                <div wmCard  name="card1">
+                                    <div wmCardContent partialContainer  name="card_content1">
+                                        <img wmPicture #wm_picture21="wmPicture" [alt]="wm_picture21.alttext" wmImageCache="true" [attr.aria-label]="wm_picture21.arialabel || 'Image'"  name="Picture" width="100%" picturesource.bind="item.image" height="100%" class="thumbnail-list-pic">
+                                    </div>
+                                </div>
+                            </ng-template>
+                        </div>
+                    </div>
+                    <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem2" horizontalalign="center">
+                        <img wmPicture #wm_picture22="wmPicture" [alt]="wm_picture22.alttext" wmImageCache="true" [attr.aria-label]="wm_picture22.arialabel || 'Image'"  resizemode="contain" name="picture2" picturesource.bind="Widgets.GetProductPicturesList1.selecteditem.image" height="500" class="thumb-original">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow3">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3_1">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="containerPhonePicsMobile" *wmShowInDevice="'xs,sm'" show="false">
+                    <div class="app-carousel carousel" style="undefined"><carousel wmCarousel #wm_carousel_ref_1="wmCarousel"   height="300" type="dynamic" name="carouselPhonePicsMobile" dataset.bind="Variables.wsGetProductPictures.dataSet" controls="both" show="true" animation="none" datasource.bind="Variables.wsGetProductPictures" interval="0" [ngClass]="wm_carousel_ref_1.navigationClass">
+                        @if(!wm_carousel_ref_1.fieldDefs){<div >{{wm_carousel_ref_1.nodatamessage}}</div>}
+                    @for (item of wm_carousel_ref_1.fieldDefs; track item; let i = $index) {
+                        <slide wmCarouselTemplate #carouselTemplateRef="carouselTemplateRef"  horizontalalign="center" name="carousel_template1">
+                        <ng-container [ngTemplateOutlet]="carouselTempRef1"
+                        [ngTemplateOutletContext]="{item:item, index:i}"
+                        [ngTemplateOutletInjector]="wm_carousel_ref_1.createCustomInjector('carousel_item_' + carouselTemplateRef.trackId, {item:item, index:i})"></ng-container>
+                        </slide>
+                       }
+                    <ng-template #carouselTempRef1 let-item="item" let-index="index">
+                            <img wmPicture #wm_picture23="wmPicture" [alt]="wm_picture23.alttext" wmImageCache="true" [attr.aria-label]="wm_picture23.arialabel || 'Image'"  width="100%" name="picture3" resizemode="contain" picturesource.bind="item.image" height="300px">
+                        </ng-template>
+                    </carousel></div>
+                </div>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow2">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="container1" horizontalalign="center" height="330px">
+                    <div wmSpinner #wm_spinner2="wmSpinner" role="alert" [attr.aria-label]="wm_spinner2.arialabel || 'Loading...'" aria-live="assertive" aria-busy="true"  show="true" name="spinner1" servicevariabletotrack="wsGetProductPictures"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+}</ng-container></div>

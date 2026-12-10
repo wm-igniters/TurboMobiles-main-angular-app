@@ -1,0 +1,17 @@
+<div wmPage #wm_page9="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page9.arialabel"  pagetitle="Shop Broadbands" name="page1">
+    <header wmHeader #wm_header8="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header8.arialabel || 'Page header'"  content="header" name="header1"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1">
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="12" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow1">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                        <ol wmBreadcrumb  dataset.bind="Variables.stvBreadcrumbDataset.dataSet" class="attribute-based" itemid="id" itemlabel="label" itemicon="icon" itemlink="link" name="breadcrumb1" datasource.bind="Variables.stvBreadcrumbDataset"></ol>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3"></div>
+                </div>
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+</div>

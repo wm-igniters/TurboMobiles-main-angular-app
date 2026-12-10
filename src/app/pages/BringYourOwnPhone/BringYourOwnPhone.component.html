@@ -1,0 +1,22 @@
+<div wmPage #wm_page1="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page1.arialabel"  pagetitle="Bring Your Own Phone" name="page1">
+    <header wmHeader #wm_header1="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header1.arialabel || 'Page header'"  content="header" name="header1"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1">
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="12" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow1">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                        <ol wmBreadcrumb  dataset.bind="Variables.stvBreadcrumbDataset.dataSet" class="attribute-based" itemid="id" itemlabel="label" itemicon="icon" itemlink="link" name="breadcrumb1" datasource.bind="Variables.stvBreadcrumbDataset"></ol>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow3">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn4">
+                        <section wmPrefab redrawable data-role="prefab"  prefabname="ShopPhones" name="ShopPhones1" type="Bring Your Own Phone" vieworders.event="Actions.goToPage_OrdersList.invoke()" continueshopping.event="Actions.goToPage_Home.invoke()" userid.bind="Variables.loggedInUser.dataSet.id" cancel.event="Actions.goToPage_Home.invoke()"></section>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3"></div>
+                </div>
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+</div>

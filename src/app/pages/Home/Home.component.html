@@ -1,0 +1,83 @@
+<div wmPage #wm_page3="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page3.arialabel"  pagetitle="Home" name="page1">
+    <header wmHeader #wm_header3="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header3.arialabel || 'Page header'"  content="header" name="header1" class="landing"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1" backgroundimage="resources/images/imagelists/landing-bg.svg" backgroundrepeat="no-repeat" backgroundposition="top, center" backgroundsize="100%" backgroundattachment="scroll" class="landing">
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="12" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow4">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn5_1">
+                        <div wmLinearLayout  direction="row" spacing="12" name="linearlayout1" verticalalign="center">
+                            <div wmLinearLayoutItem  name="linearlayoutitem1" flexgrow="6" paddingbottom="160px">
+                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container7" horizontalalign="left">
+                                    <h1 wmLabel #wm_label289="wmLabel"  name="label1" class="h1" caption="One-Stop Shop for All" type="h1"></h1>
+                                    <h1 wmLabel #wm_label290="wmLabel"  class="h1" caption="Your Mobile Needs" name="label5" type="h1"></h1>
+                                    <h3 wmLabel #wm_label291="wmLabel"  name="label3" caption.bind="appLocale.l_findPurchasePerfectPhone" class="h3" type="h3"></h3>
+                                </div>
+                            </div>
+                            <div wmLinearLayoutItem  flexgrow="6" name="linearlayoutitem2">
+                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container8" horizontalalign="center">
+                                    <img wmPicture #wm_picture37="wmPicture" [alt]="wm_picture37.alttext" wmImageCache="true" [attr.aria-label]="wm_picture37.arialabel || 'Image'"  resizemode="cover" name="picture1" picturesource="resources/images/imagelists/landing-banner-mobile.png" pictureaspect="None">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow5">
+                    <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn9_1" horizontalalign="left"></div>
+                    <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn10"></div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3" horizontalalign="center">
+                        <h2 wmLabel #wm_label292="wmLabel"  name="label4" caption.bind="appLocale.l_smartPhones" class="h2 m-vert-lg" type="h2"></h2>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow3">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn5">
+                        <section wmPrefab redrawable data-role="prefab"  prefabname="PhonesList" name="PhonesList1" produclistdirection="horizontal" selectphone.event="PhonesList1Selectphone($event, $data)"></section>
+                    </div>
+                </div>
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+                
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+    </div>

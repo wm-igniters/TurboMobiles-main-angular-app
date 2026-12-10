@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Angular build cache & output
+.angular/
+dist/
+out-tsc/
+
+# Generated reports
+dependency-report.html
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.log

@@ -1,0 +1,7 @@
+<div wmPage #wm_page5="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page5.arialabel"  name="mainpage" pagetitle="Main">
+    <header wmHeader #wm_header4="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header4.arialabel || 'Page header'"  content="header" name="header" height="auto"></header>
+    <main wmContent data-role="page-content" role="main"  name="content">
+        <aside wmLeftPanel #wm_left_panel2="wmLeftPanel" partialContainer data-role="page-left-panel" [attr.aria-label]="wm_left_panel2.arialabel || 'Left navigation panel'" wmSmoothscroll="false"  columnwidth="2" name="leftpanel" content="leftnav"></aside>
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="10" name="mainContent" paddingright="15px" paddingleft="15px"><ng-container >@if (compilePageContent) {{{onPageContentReady()}}}</ng-container></div>
+    </main>
+</div>

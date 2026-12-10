@@ -1,0 +1,54 @@
+<div wmPage #wm_page2="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page2.arialabel"  pagetitle="Configuration" name="page1" scripts-to-load="node_modules-wavemaker-app-ng-runtime-scripts-datatable-datatable.js,node_modules-jquery-ui-ui-widgets-resizable.js">
+    <header wmHeader #wm_header2="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header2.arialabel || 'Page header'"  content="header" name="header1"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1">
+        <aside wmLeftPanel #wm_left_panel1="wmLeftPanel" partialContainer data-role="page-left-panel" [attr.aria-label]="wm_left_panel1.arialabel || 'Left navigation panel'" wmSmoothscroll="false"  columnwidth="2" content="leftnav" name="left_panel1"></aside>
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="10" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow1">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                        <h3 wmLabel #wm_label267="wmLabel"  name="label1" caption="Configuartion" class="h3" type="h3"></h3>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                        <div wmTable="table_1" wmTableFilterSort wmTableCUD #table_1 data-identifier="table"  statehandler="none" name="GetAddOnCategoriesTable1" title="Categories List" dataset.bind="Variables.wsGetAddOnCategories.dataSet.content" navigation="Basic" showrowindex="true" datasource.bind="Variables.wsGetAddOnCategories" isdynamictable="false" isrowexpansionenabled="false" table_reference="table_1">
+                            <div wmTableColumn  binding="name" caption="Name" edit-widget-type="text" type="string" show="true" readonly="false" index="0" headerIndex="0"  [formGroup]="table_1.ngform" >
+                    
+                    <ng-template #inlineWidgetTmpl let-row="row" let-getControl="getControl" let-getValidationMessage="getValidationMessage" let-getPendingSpinnerStatus="getPendingSpinnerStatus">
+                <div data-col-identifier="name" >
+                     <wm-input #inlineWidget wmFormWidget key="name" data-field-name="name" formControlName="name"     type="text"  show.bind="true"></wm-input>
+                     @if(getValidationMessage() && getControl() && getControl().invalid && getControl().touched){<span placement="top" container="body" tooltip="{{getValidationMessage()}}" class="app-label text-danger wi wi-error">
+                                    </span>}
+                    @if(getPendingSpinnerStatus()){
+                        <div class="overlay"><span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span></div>
+                     }
+                     @if(getValidationMessage()){<span class="sr-only" >{{getValidationMessage()}}</span>}
+                 </div>
+            </ng-template>
+                    
+                    </div>
+                            <div wmTableColumn  binding="isActive" caption="Is Active" widget-type="checkbox" edit-widget-type="text" type="string" show="true" readonly="false" index="1" headerIndex="1" customExpression="true"  [formGroup]="table_1.ngform" >
+                    
+                    <ng-template #inlineWidgetTmpl let-row="row" let-getControl="getControl" let-getValidationMessage="getValidationMessage" let-getPendingSpinnerStatus="getPendingSpinnerStatus">
+                <div data-col-identifier="isActive" >
+                     <wm-input #inlineWidget wmFormWidget key="isActive" data-field-name="isActive" formControlName="isActive"     type="text"  show.bind="true"></wm-input>
+                     @if(getValidationMessage() && getControl() && getControl().invalid && getControl().touched){<span placement="top" container="body" tooltip="{{getValidationMessage()}}" class="app-label text-danger wi wi-error">
+                                    </span>}
+                    @if(getPendingSpinnerStatus()){
+                        <div class="overlay"><span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span></div>
+                     }
+                     @if(getValidationMessage()){<span class="sr-only" >{{getValidationMessage()}}</span>}
+                 </div>
+            </ng-template>
+                    
+                    <ng-template #customExprTmpl let-row="row" let-colDef="colDef" let-editRow="editRow" let-deleteRow="deleteRow" let-addNewRow="addNewRow"><div data-col-identifier="isActive">
+                                <div wmCheckbox  datavalue.bind="row.getProperty(&apos;isActive&apos;)" disabled.bind="colDef.readonly" class conditionalclass conditionalstyle click.event="Variables.wsPatchAddOnCategory.invoke()" [ngModelOptions]="{standalone: true}" datavaluesource.bind  ngModel style="height:100%"></div>
+                            </div></ng-template></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+    <footer wmFooter #wm_footer1="wmFooter" partialContainer data-role="page-footer" role="contentinfo" [attr.aria-label]="wm_footer1.arialabel || 'Page footer'"  content="footer" name="footer1"></footer>
+</div>

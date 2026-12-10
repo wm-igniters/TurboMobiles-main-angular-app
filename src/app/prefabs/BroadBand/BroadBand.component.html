@@ -1,0 +1,1041 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="layoutgrid1">
+        <div wmLayoutGridRow  name="gridrow1">
+            <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn96"></div>
+            <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn1">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="containerCoverage" padding="20px">
+                    <form wmForm data-role=""  #form_1 ngNativeValidate [formGroup]="form_1.ngform" [noValidate]="form_1.validationtype !== 'html'"
+                    class="" [class]="form_1.captionAlignClass" [autocomplete]="form_1.autocomplete ? 'on' : 'off'" captionposition=top  errormessage captionposition="top" title enctype="application/x-www-form-urlencoded" method="post" dataset.bind="Variables.stvCoverage.dataSet" captionalign="left" name="stvCoverageForm1" submit.event="Widgets.dialogCoverageSucess.open()" postmessage datasource.bind="Variables.stvCoverage" numberOfFields="2">
+                        
+                        <div wmLayoutGrid  columns="1" name="layoutgrid3">
+                            <div wmLayoutGridRow  name="gridrow50_1">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn84">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container9_2" class="form-group" marginbottom="20px">
+                              <h4 wmLabel #wm_label1="wmLabel"  name="label36_2" caption="Check Coverage" class="h4 font-medium" marginbottom="8px" type="h4"></h4> <h6 wmLabel #wm_label2="wmLabel"  caption="Please eneter ZIP to check for coverage in your area" name="label37_1" class="h6 text-muted font-medium" margintop="0px" type="h6"></h6>
+                              </div>
+                              </div>
+                            </div>
+                            <div wmLayoutGridRow  name="gridrow6">
+                              <div wmLayoutGridColumn  columnwidth="4" name="gridcolumn8">
+                              <div data-role="form-field" [formGroup]="form_1.ngform" wmFormField wmCaptionPosition #formfield_1="wmFormField" widgettype="text" [hidden]="!formfield_1.show"  name="zipcode" readonly="false" displayname="Zip Code" key="zip code" type="string" show="true" required="true" validationmessage="Enter valid ZIP code" inputtype="text" placeholder maxchars="6" regexp="^[0-9]{5,6}$" __validationId="wmform-field-error-253c-be62-3c18" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_1.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_1.displayname" class="app-label control-label formfield-label {{form_1._captionClass}}"
+                                        [ngStyle]="{width: form_1.captionsize}" [ngClass]="{'text-danger': formfield_1._control?.invalid && formfield_1._control?.touched && form_1.isUpdateMode,
+                                         required: form_1.isUpdateMode && formfield_1.required}" [attr.aria-label]="formfield_1.displayname ? null : formfield_1.arialabel" [textContent]="formfield_1.displayname"> </label>
+                            <div [ngClass]="formfield_1.displayname ? form_1._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_1.isUpdateMode || formfield_1.viewmodewidget === 'default' || formfield_1.widgettype === 'upload'" [innerHTML]="formfield_1.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_1.isUpdateMode && formfield_1.viewmodewidget !== 'default'" formControlName="zip code"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="zipcode_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_1.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_1._control?.invalid && formfield_1._control?.touched) && form_1.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_1.hint"></p> }
+                                @if (formfield_1._control?.invalid && formfield_1._control?.touched && form_1.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_1.validationmessage" id="wmform-field-error-253c-be62-3c18">
+                                                    <span aria-hidden="true" [textContent]="formfield_1.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="8" name="gridcolumn10">
+                              <div data-role="form-field" [formGroup]="form_1.ngform" wmFormField wmCaptionPosition #formfield_2="wmFormField" widgettype="text" [hidden]="!formfield_2.show"  name="country" readonly="false" displayname="Country" key="country" type="string" show="true" placeholder="United States" disabled="true" inputtype="text" __validationId="wmform-field-error-ffb3-8b7d-8cd5" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_1.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_2.displayname" class="app-label control-label formfield-label {{form_1._captionClass}}"
+                                        [ngStyle]="{width: form_1.captionsize}" [ngClass]="{'text-danger': formfield_2._control?.invalid && formfield_2._control?.touched && form_1.isUpdateMode,
+                                         required: form_1.isUpdateMode && formfield_2.required}" [attr.aria-label]="formfield_2.displayname ? null : formfield_2.arialabel" [textContent]="formfield_2.displayname"> </label>
+                            <div [ngClass]="formfield_2.displayname ? form_1._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_1.isUpdateMode || formfield_2.viewmodewidget === 'default' || formfield_2.widgettype === 'upload'" [innerHTML]="formfield_2.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_1.isUpdateMode && formfield_2.viewmodewidget !== 'default'" formControlName="country"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="country_formWidget"    type="text"  show.bind="true"></wm-input>
+                                @if(formfield_2.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_2._control?.invalid && formfield_2._control?.touched) && form_1.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_2.hint"></p> }
+                                @if (formfield_2._control?.invalid && formfield_2._control?.touched && form_1.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_2.validationmessage" id="wmform-field-error-ffb3-8b7d-8cd5">
+                                                    <span aria-hidden="true" [textContent]="formfield_2.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                            </div>
+                        </div>
+                        <div wmFormAction name="save"  key="save" display-name="Check Coverage" show="true" class="form-save btn-primary" iconclass title="Check Coverage" action disabled="false" widget-type="button" type="submit" update-mode="true" ></div>
+                    </form>
+                </div>
+            </div>
+            <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn97"></div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow4">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn6"></div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow3">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn5"></div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow2">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="containerWizard" show="false" *wmShowInDevice="'all'">
+                    <div wmWizard #wm_wizard_ref_1="wmWizard"  stepstyle="justified" class="number" name="wizardBroadband" cancel.event="wizardBroadbandCancel(widget, steps)" cancelable="true" show="true" actionsalignment="right" previousbtnlabel="Back" nextbtnlabel="Continue" donebtnlabel="Continue" done.event="Widgets.dialogConfirmOrder.open()" defaultstep="wizardstepPricePaln" *wmShowInDevice="'md,lg'">
+                        <form wmWizardStep partialContainer #wizard_step_id_1="wmWizardStep"  name="wizardstepPricePaln" title="Price Paln" show="true">
+                       <ng-template [ngIf]="wizard_step_id_1.isInitialized">
+                            <div wmList wmLiveActions  listclass="list-group app-horizontal-list" template="true" template-name="Business Card" itemsperrow="xs-1 sm-2 md-3 lg-3" class="media-list active-list plans-list" statehandler="none" name="GetBroadbandPlanList1" dataset.bind="Variables.wsGetBroadbandPlan.dataSet.content" navigation="On-Demand" paginationclass="btn-default" itemclass="list-group-item col-xs-12 col-sm-4 col-md-4 col-lg-4" direction="horizontal" datasource.bind="Variables.wsGetBroadbandPlan">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container10" class="plan-header">
+                              <p wmLabel #wm_label3="wmLabel"  caption="Recommended" name="labelRecommended" show.bind="item.isRecommended ===true" class="highlight" paddingright="0.5em" paddingleft="0.5em" type="p"></p> <h5 wmLabel #wm_label4="wmLabel"  name="labelBroadbandPlanName" caption.bind="item.name" class="h5 text-uppercase font-semibold text-muted-2" type="h5"></h5> <h1 wmLabel #wm_label5="wmLabel"  name="labelPrice" caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h1 font-semibold" margintop="-8px" marginbottom="-8px" type="h1"></h1> <p wmLabel #wm_label6="wmLabel"  name="labelInfo" caption="Taxes &amp; Fee included" class="small text-muted" margintop="0px" type="p"></p> <h4 wmLabel #wm_label7="wmLabel"  name="labelTag" caption.bind="item.tag" class="h4" type="h4"></h4> <p wmLabel #wm_label8="wmLabel"  name="labelDescription" caption.bind="item.description" class="small panel no-border bg-tertiary" margin="0px" type="p"></p>
+                              <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" statehandler="URL" name="GetBroadbandPlanFeaturesList1" dataset.bind="item.broadbandPlanFeatureses" navigation="None" disableitem="true" datasetboundexpr="Widgets.GetBroadbandPlanList1.currentItem.broadbandPlanFeatureses">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="media-left" name="container4">
+                              <span wmIcon  name="icon4" iconclass.bind="item.image + &quot; icon-lg text-primary&quot;"></span>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container5">
+                              <h5 wmLabel #wm_label9="wmLabel"  name="BroadbandFeature" class="h5 font-semibold" caption.bind="item.feature" fontunit="em" marginbottom="0px" type="h5"></h5> <p wmLabel #wm_label10="wmLabel"  name="BroadbandFeatureDesc" caption.bind="item.description" class="text-muted" margintop="0px" type="p"></p>
+                              </div>
+                              </ng-template>
+                              </div>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container11" class="plan-body">
+                              <h4 wmLabel #wm_label11="wmLabel"  caption="Physical Broadband equipment inc." name="labelCommonDesc" class="h4" type="h4"></h4>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container12" class="plan-footer">
+                              <button wmButton #wm_button1="wmButton" [attr.aria-label]="wm_button1.arialabel || (wm_button1.badgevalue ? wm_button1.caption + ' ' + wm_button1.badgevalue : wm_button1.caption) || null"  class="btn-secondary btn-block" caption.bind="&apos;Add &apos;+item.name" type="button" name="buttonAdd" iconclass click.event="buttonAddClick($event, widget, item, currentItemWidgets)"></button> <button wmButton #wm_button2="wmButton" [attr.aria-label]="wm_button2.arialabel || (wm_button2.badgevalue ? wm_button2.caption + ' ' + wm_button2.badgevalue : wm_button2.caption) || null"  class="btn-secondary  btn-block outline" caption.bind="&apos;Remove &apos;+item.name" type="button" iconclass name="buttonRemove" click.event="buttonRemoveClick($event, widget, item, currentItemWidgets)" show="false"></button>
+                              </div>
+                              </ng-template>
+                            </div>
+                        </ng-template></form>
+                        <form wmWizardStep partialContainer #wizard_step_id_2="wmWizardStep"  name="wizardstepSummary" title="Summary" load.event="wizardstepSummaryLoad(widget, stepIndex)" *wmShowInDevice="'md,lg'">
+                       <ng-template [ngIf]="wizard_step_id_2.isInitialized">
+                            <div wmLayoutGrid  name="layoutgrid6">
+                              <div wmLayoutGridRow  name="gridrow26">
+                              <div wmLayoutGridColumn  columnwidth="9" name="gridcolumn33">
+                              <h3 wmLabel #wm_label12="wmLabel"  name="labelOrderSummary" caption="Order Summary" class="h3" type="h3"></h3>
+                              <div wmList wmLiveActions  listclass="list-group" template="true" template-name="Business Card" itemsperrow="xs-1 sm-2 md-3 lg-3" class="list-card active-card" statehandler="none" name="ListSelectedProductDetails" dataset.bind="Variables.stvSelectedProduct.dataSet" navigation="Scroll" disableitem="false" datasource.bind="Variables.stvSelectedProduct">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmCard  name="card2">
+                              <div wmCardContent partialContainer  fontsize="0.8" fontunit="em" name="card_content2">
+                              <div wmLayoutGrid  columns="2" name="layoutgrid6">
+                              <div wmLayoutGridRow  name="gridrow24">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn32">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="containerProductFeatures">
+                              <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummny-list" statehandler="none" name="ListSelectedProductFeatures" dataset.bind="item.broadbandPlanFeatureses" navigation="Scroll" disableitem="true" show.bind="item.broadbandPlanFeatureses.length &gt;0" datasetboundexpr="Widgets.ListSelectedProductDetails.currentItem.broadbandPlanFeatureses">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container9" paddingleft="1.25em">
+                              <span wmIcon  name="icon2" iconclass.bind="item.image + &apos; icon-md&apos;"></span> <p wmLabel #wm_label13="wmLabel"  name="Name" class="small" caption.bind="item.feature" fontunit="em" type="p"></p>
+                              </div>
+                              </ng-template>
+                              </div>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="containerInstallationKit" show.bind="item.isInstallationKit" load.event="containerInstallationKitLoad(widget, item, currentItemWidgets)" horizontalalign="center">
+                              <img wmPicture #wm_picture1="wmPicture" [alt]="wm_picture1.alttext" wmImageCache="true" [attr.aria-label]="wm_picture1.arialabel || 'Image'"  resizemode="cover" name="pictureInstallationKit" show="true" picturesource="resources/images/imagelists/installation-kit.svg">
+                              </div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow25">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn33"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow26">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn34"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow27">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn35">
+                              <p wmLabel #wm_label14="wmLabel"  name="labelPaln" caption.bind="item.name" class="font-semibold" type="p"></p>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn38" horizontalalign="right">
+                              <p wmLabel #wm_label15="wmLabel"  name="labePrice" caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" type="p"></p>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow28">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn36"></div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn37" horizontalalign="right">
+                              <a wmAnchor #wm_anchor1="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor1.arialabel || (wm_anchor1.badgevalue ? wm_anchor1.caption + ' ' + wm_anchor1.badgevalue : wm_anchor1.caption) || null"  name="anchorEdit" caption="Edit" textdecoration="underline" click.event="anchorEditClick($event, widget, item, currentItemWidgets)" class="small" marginright="0.5em" marginleft="0.5em"></a> <a wmAnchor #wm_anchor2="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor2.arialabel || (wm_anchor2.badgevalue ? wm_anchor2.caption + ' ' + wm_anchor2.badgevalue : wm_anchor2.caption) || null"  name="anchorViewDetails" caption="View details" textdecoration="underline" click.event="anchorViewDetailsClick($event, widget, item, currentItemWidgets)" class="btn-transparent small" marginleft="0.5em"></a>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </ng-template>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn34">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container23" class="summary-amount">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container25" class="summary-amount-body">
+                              <div wmLayoutGrid  name="layoutgrid18">
+                              <div wmLayoutGridRow  name="gridrow47_1" paddingtop="24px">
+                              <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn52">
+                              <h6 wmLabel #wm_label16="wmLabel"  name="label18_2" caption="Subtotal" class="h6 font-medium text-muted" type="h6"></h6>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn53_1" horizontalalign="right">
+                              <h5 wmLabel #wm_label17="wmLabel"  name="label19_1" caption.bind="getSubTotal(Variables.stvSelectedProduct.dataSet) | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h5 font-semibold" type="h5"></h5>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow48_1" paddingtop="24px" paddingbottom="24px">
+                              <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn54_2">
+                              <h6 wmLabel #wm_label18="wmLabel"  name="label20_1" caption="Taxes" class="h6 font-medium text-muted" type="h6"></h6>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn55" horizontalalign="right">
+                              <h5 wmLabel #wm_label19="wmLabel"  name="label22" caption.bind="0 | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h5 font-semibold" type="h5"></h5>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow50" class="border-top" paddingtop="24px" paddingbottom="24px">
+                              <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn58">
+                              <h6 wmLabel #wm_label20="wmLabel"  name="label24" caption="SIM Card" class="h6 font-medium text-muted" type="h6"></h6>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn59" horizontalalign="right">
+                              <h5 wmLabel #wm_label21="wmLabel"  name="label25" caption.bind="0 | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h5 font-semibold" type="h5"></h5>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow51" class="border-top" paddingtop="24px">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn60">
+                              <div wmComposite wmCaptionPosition   name="composite2_1" captionposition="top">
+                              <h6 wmLabel #wm_label22="wmLabel"  class="h6 font-medium text-muted" name="label28" caption="Promo/ Referral Code" marginbottom="12px" type="h6"></h6>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container39" class="form-group input-group">
+                              <wm-input  name="text1" placeholder="Enter Coupon Code"  ngModel></wm-input> <a wmAnchor #wm_anchor3="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor3.arialabel || (wm_anchor3.badgevalue ? wm_anchor3.caption + ' ' + wm_anchor3.badgevalue : wm_anchor3.caption) || null"  name="anchor4" caption="Apply" class="input-group-addon"></a>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container26" class="summary-amount-footer">
+                              <div wmLayoutGrid  name="layoutgrid27_1">
+                              <div wmLayoutGridRow  name="gridrow88_1">
+                              <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn114">
+                              <h5 wmLabel #wm_label23="wmLabel"  name="label26" caption="Total" class="h5 font-medium text-muted" margintop="8px" type="h5"></h5>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn115" horizontalalign="right">
+                              <h3 wmLabel #wm_label24="wmLabel"  name="label27" caption.bind="getSubTotal(Variables.stvSelectedProduct.dataSet) | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h3 font-semibold" type="h3"></h3>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow27">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn35"></div> <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn36"></div>
+                              </div>
+                            </div>
+                        </ng-template></form>
+                        <form wmWizardStep partialContainer #wizard_step_id_3="wmWizardStep"  name="wizardstepAddress" title="Address">
+                       <ng-template [ngIf]="wizard_step_id_3.isInitialized">
+                            <form wmForm data-role=""  #form_2 ngNativeValidate [formGroup]="form_2.ngform" [noValidate]="form_2.validationtype !== 'html'"
+                    class="" [class]="form_2.captionAlignClass" [autocomplete]="form_2.autocomplete ? 'on' : 'off'" captionposition=top  errormessage captionposition="top" title enctype="application/x-www-form-urlencoded" method="get" dataset.bind="Variables.wsGetUserAddressDetails.dataSet.content" captionalign="left" name="UserAddressDetailsForm1" datasource.bind="Variables.wsGetUserAddressDetails" numberOfFields="7">
+                        
+                              <div wmLayoutGrid  columns="2" name="layoutgrid8">
+                              <div wmLayoutGridRow  name="gridrow40_1">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn60_1">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_3="wmFormField" widgettype="checkbox" [hidden]="!formfield_3.show"  name="IsAddressSameAsPrimary" key="IsAddressSameAsPrimary" show="true" type="boolean" placeholder caption="Same Address As Primary Address" __validationId="wmform-field-error-05bc-53f8-66a1" __widgetType="checkbox">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="checkbox">
+                            <label [hidden]="!formfield_3.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_3._control?.invalid && formfield_3._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_3.required}" [attr.aria-label]="formfield_3.displayname ? null : formfield_3.arialabel" [textContent]="formfield_3.displayname"> </label>
+                            <div [ngClass]="formfield_3.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_3.viewmodewidget === 'default' || formfield_3.widgettype === 'upload'" [innerHTML]="formfield_3.getCaption()"></span>
+                                <div wmCheckbox [class.hidden]="!form_2.isUpdateMode && formfield_3.viewmodewidget !== 'default'" formControlName="IsAddressSameAsPrimary"  click.event="IsAddressSameAsPrimaryClick($event, widget)" focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="IsAddressSameAsPrimary_formWidget"   show.bind="true"></div>
+                                @if(formfield_3.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_3._control?.invalid && formfield_3._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_3.hint"></p> }
+                                @if (formfield_3._control?.invalid && formfield_3._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_3.validationmessage" id="wmform-field-error-05bc-53f8-66a1">
+                                                    <span aria-hidden="true" [textContent]="formfield_3.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn62"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow37">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn55_1">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_4="wmFormField" widgettype="text" [hidden]="!formfield_4.show"  name="addressLine1" key="addressLine1" displayname="Address Line1" show="true" type="string" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-d1af-8530-f0ee" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_4.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_4._control?.invalid && formfield_4._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_4.required}" [attr.aria-label]="formfield_4.displayname ? null : formfield_4.arialabel" [textContent]="formfield_4.displayname"> </label>
+                            <div [ngClass]="formfield_4.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_4.viewmodewidget === 'default' || formfield_4.widgettype === 'upload'" [innerHTML]="formfield_4.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_2.isUpdateMode && formfield_4.viewmodewidget !== 'default'" formControlName="addressLine1"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="addressLine1_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_4.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_4._control?.invalid && formfield_4._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_4.hint"></p> }
+                                @if (formfield_4._control?.invalid && formfield_4._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_4.validationmessage" id="wmform-field-error-d1af-8530-f0ee">
+                                                    <span aria-hidden="true" [textContent]="formfield_4.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  name="gridcolumn1" columnwidth="6">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_5="wmFormField" widgettype="text" [hidden]="!formfield_5.show"  name="addressLine2" key="addressLine2" displayname="Address Line2" show="true" type="string" inputtype="text" placeholder="Enter value" required="false" __validationId="wmform-field-error-59c1-deaf-44d1" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_5.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_5._control?.invalid && formfield_5._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_5.required}" [attr.aria-label]="formfield_5.displayname ? null : formfield_5.arialabel" [textContent]="formfield_5.displayname"> </label>
+                            <div [ngClass]="formfield_5.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_5.viewmodewidget === 'default' || formfield_5.widgettype === 'upload'" [innerHTML]="formfield_5.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_2.isUpdateMode && formfield_5.viewmodewidget !== 'default'" formControlName="addressLine2"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="addressLine2_formWidget"    type="text"  show.bind="true"></wm-input>
+                                @if(formfield_5.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_5._control?.invalid && formfield_5._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_5.hint"></p> }
+                                @if (formfield_5._control?.invalid && formfield_5._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_5.validationmessage" id="wmform-field-error-59c1-deaf-44d1">
+                                                    <span aria-hidden="true" [textContent]="formfield_5.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow1">
+                              <div wmLayoutGridColumn  name="gridcolumn3" columnwidth="6">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_6="wmFormField" widgettype="text" [hidden]="!formfield_6.show"  name="city" key="city" displayname="City" show="true" type="string" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-af37-d641-c497" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_6.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_6._control?.invalid && formfield_6._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_6.required}" [attr.aria-label]="formfield_6.displayname ? null : formfield_6.arialabel" [textContent]="formfield_6.displayname"> </label>
+                            <div [ngClass]="formfield_6.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_6.viewmodewidget === 'default' || formfield_6.widgettype === 'upload'" [innerHTML]="formfield_6.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_2.isUpdateMode && formfield_6.viewmodewidget !== 'default'" formControlName="city"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="city_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_6.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_6._control?.invalid && formfield_6._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_6.hint"></p> }
+                                @if (formfield_6._control?.invalid && formfield_6._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_6.validationmessage" id="wmform-field-error-af37-d641-c497">
+                                                    <span aria-hidden="true" [textContent]="formfield_6.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  name="gridcolumn2" columnwidth="6">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_7="wmFormField" widgettype="select" [hidden]="!formfield_7.show"  name="state" key="state" displayname="State" show="true" type="list" placeholder="Select value" dataset.bind="Variables.wsGetStates.dataSet.content" datafield="id" displayfield="name" required="true" datasource.bind="Variables.wsGetStates" __validationId="wmform-field-error-2c55-684b-827c" __widgetType="select">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="select">
+                            <label [hidden]="!formfield_7.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_7._control?.invalid && formfield_7._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_7.required}" [attr.aria-label]="formfield_7.displayname ? null : formfield_7.arialabel" [textContent]="formfield_7.displayname"> </label>
+                            <div [ngClass]="formfield_7.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_7.viewmodewidget === 'default' || formfield_7.widgettype === 'upload'" [innerHTML]="formfield_7.getCaption()"></span>
+                                <wm-select required=true [class.hidden]="!form_2.isUpdateMode && formfield_7.viewmodewidget !== 'default'" formControlName="state"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="state_formWidget"  show.bind="true"></wm-select>
+                                @if(formfield_7.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_7._control?.invalid && formfield_7._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_7.hint"></p> }
+                                @if (formfield_7._control?.invalid && formfield_7._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_7.validationmessage" id="wmform-field-error-2c55-684b-827c">
+                                                    <span aria-hidden="true" [textContent]="formfield_7.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow2">
+                              <div wmLayoutGridColumn  name="gridcolumn5" columnwidth="6">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_8="wmFormField" widgettype="text" [hidden]="!formfield_8.show"  name="zipCode" key="zipCode" displayname="Zip Code" show="true" type="string" inputtype="text" placeholder="Enter value" required="true" regexp="^[0-9]{5,6}$" __validationId="wmform-field-error-b99c-6c4d-7e4c" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_8.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_8._control?.invalid && formfield_8._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_8.required}" [attr.aria-label]="formfield_8.displayname ? null : formfield_8.arialabel" [textContent]="formfield_8.displayname"> </label>
+                            <div [ngClass]="formfield_8.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_8.viewmodewidget === 'default' || formfield_8.widgettype === 'upload'" [innerHTML]="formfield_8.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_2.isUpdateMode && formfield_8.viewmodewidget !== 'default'" formControlName="zipCode"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="zipCode_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_8.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_8._control?.invalid && formfield_8._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_8.hint"></p> }
+                                @if (formfield_8._control?.invalid && formfield_8._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_8.validationmessage" id="wmform-field-error-b99c-6c4d-7e4c">
+                                                    <span aria-hidden="true" [textContent]="formfield_8.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  name="gridcolumn4" columnwidth="6">
+                              <div data-role="form-field" [formGroup]="form_2.ngform" wmFormField wmCaptionPosition #formfield_9="wmFormField" widgettype="text" [hidden]="!formfield_9.show"  name="country" key="country" displayname="Country" show="true" type="string" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-721c-e521-412c" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_2.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_9.displayname" class="app-label control-label formfield-label {{form_2._captionClass}}"
+                                        [ngStyle]="{width: form_2.captionsize}" [ngClass]="{'text-danger': formfield_9._control?.invalid && formfield_9._control?.touched && form_2.isUpdateMode,
+                                         required: form_2.isUpdateMode && formfield_9.required}" [attr.aria-label]="formfield_9.displayname ? null : formfield_9.arialabel" [textContent]="formfield_9.displayname"> </label>
+                            <div [ngClass]="formfield_9.displayname ? form_2._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_2.isUpdateMode || formfield_9.viewmodewidget === 'default' || formfield_9.widgettype === 'upload'" [innerHTML]="formfield_9.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_2.isUpdateMode && formfield_9.viewmodewidget !== 'default'" formControlName="country"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="country_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_9.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_9._control?.invalid && formfield_9._control?.touched) && form_2.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_9.hint"></p> }
+                                @if (formfield_9._control?.invalid && formfield_9._control?.touched && form_2.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_9.validationmessage" id="wmform-field-error-721c-e521-412c">
+                                                    <span aria-hidden="true" [textContent]="formfield_9.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              </div>
+                            </form>
+                        </ng-template></form>
+                        <form wmWizardStep partialContainer #wizard_step_id_4="wmWizardStep"  name="wizardstepPayment" title="Payment" load.event="wizardstepPaymentLoad(widget, stepIndex)">
+                       <ng-template [ngIf]="wizard_step_id_4.isInitialized">
+                            <div wmLayoutGrid  name="layoutgrid9">
+                              <div wmLayoutGridRow  name="gridrow42">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn63"></div> <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn64"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow43">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn65">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container17" *wmShowInDevice="'md,lg'">
+                              <div wmLayoutGrid  name="layoutgrid11">
+                              <div wmLayoutGridRow  name="gridrow36">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn63_1">
+                              <p wmLabel #wm_label25="wmLabel"  name="label38" caption="Order Details" type="p"></p>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn64_1"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow47_1">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn70_1">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container9_1" paddingleft="1.25em">
+                              <p wmLabel #wm_label26="wmLabel"  name="Name" class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.name" fontsize="1.143" fontunit="em" type="p"></p> <p wmLabel #wm_label27="wmLabel"  name="Tag" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.tag" class="p text-muted" type="p"></p>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn71_1">
+                              <p wmLabel #wm_label28="wmLabel"  class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.price | toCurrency: &apos;$&apos;: &apos;2&apos;" fontsize="1.143" fontunit="em" name="labelAmoutnt" type="p"></p>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn66">
+                              <form wmForm data-role=""  #form_3 ngNativeValidate [formGroup]="form_3.ngform" [noValidate]="form_3.validationtype !== 'html'"
+                    class="" [class]="form_3.captionAlignClass" [autocomplete]="form_3.autocomplete ? 'on' : 'off'" captionposition=top  errormessage captionposition="top" title enctype="application/x-www-form-urlencoded" method="post" dataset.bind="Variables.stvPaymentFormFieldDetails.dataSet" captionalign="left" name="stvPaymentFormFieldDetailsForm1" datasource.bind="Variables.stvPaymentFormFieldDetails" numberOfFields="6">
+                        
+                              <div wmLayoutGrid  columns="1" name="layoutgrid10">
+                              <div wmLayoutGridRow  name="gridrow44">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn67">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_10="wmFormField" widgettype="switch" [hidden]="!formfield_10.show"  name="paymnetType" readonly="false" displayname="Paymnet Type" key="paymnetType" type="string" show="true" placeholder dataset="Card, Paypal" datafield="All Fields" defaultvalue="Card" __validationId="wmform-field-error-eb5a-ffef-c43a" __widgetType="switch">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="switch">
+                            <label [hidden]="!formfield_10.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_10._control?.invalid && formfield_10._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_10.required}" [attr.aria-label]="formfield_10.displayname ? null : formfield_10.arialabel" [textContent]="formfield_10.displayname"> </label>
+                            <div [ngClass]="formfield_10.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_10.viewmodewidget === 'default' || formfield_10.widgettype === 'upload'" [innerHTML]="formfield_10.getDisplayExpr()"></span>
+                                <div wmSwitch [class.hidden]="!form_3.isUpdateMode && formfield_10.viewmodewidget !== 'default'" formControlName="paymnetType"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="paymnetType_formWidget"  show.bind="true"></div>
+                                @if(formfield_10.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_10._control?.invalid && formfield_10._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_10.hint"></p> }
+                                @if (formfield_10._control?.invalid && formfield_10._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_10.validationmessage" id="wmform-field-error-eb5a-ffef-c43a">
+                                                    <span aria-hidden="true" [textContent]="formfield_10.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow45">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn68">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_11="wmFormField" widgettype="text" [hidden]="!formfield_11.show"  name="cardholderName" readonly="false" displayname="Cardholder Name" key="cardholderName" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-0c64-d322-8559" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_11.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_11._control?.invalid && formfield_11._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_11.required}" [attr.aria-label]="formfield_11.displayname ? null : formfield_11.arialabel" [textContent]="formfield_11.displayname"> </label>
+                            <div [ngClass]="formfield_11.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_11.viewmodewidget === 'default' || formfield_11.widgettype === 'upload'" [innerHTML]="formfield_11.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_3.isUpdateMode && formfield_11.viewmodewidget !== 'default'" formControlName="cardholderName"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="cardholderName_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_11.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_11._control?.invalid && formfield_11._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_11.hint"></p> }
+                                @if (formfield_11._control?.invalid && formfield_11._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_11.validationmessage" id="wmform-field-error-0c64-d322-8559">
+                                                    <span aria-hidden="true" [textContent]="formfield_11.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow46">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn69">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_12="wmFormField" widgettype="text" [hidden]="!formfield_12.show"  name="cardNumber" readonly="false" displayname="Card Number" key="cardNumber" type="string" show="true" inputtype="text" placeholder required="true" displayformat="9999 9999 9999 9999" __validationId="wmform-field-error-8bb4-6485-733f" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_12.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_12._control?.invalid && formfield_12._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_12.required}" [attr.aria-label]="formfield_12.displayname ? null : formfield_12.arialabel" [textContent]="formfield_12.displayname"> </label>
+                            <div [ngClass]="formfield_12.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_12.viewmodewidget === 'default' || formfield_12.widgettype === 'upload'" [innerHTML]="formfield_12.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_3.isUpdateMode && formfield_12.viewmodewidget !== 'default'" formControlName="cardNumber"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="cardNumber_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_12.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_12._control?.invalid && formfield_12._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_12.hint"></p> }
+                                @if (formfield_12._control?.invalid && formfield_12._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_12.validationmessage" id="wmform-field-error-8bb4-6485-733f">
+                                                    <span aria-hidden="true" [textContent]="formfield_12.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow47">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn70">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_13="wmFormField" widgettype="text" [hidden]="!formfield_13.show"  name="expiryDate" displayname="Expiry Date" key="expiryDate" type="string" show="true" inputtype="text" placeholder required="true" displayformat="99/99" __validationId="wmform-field-error-d335-167a-eb43" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_13.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_13._control?.invalid && formfield_13._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_13.required}" [attr.aria-label]="formfield_13.displayname ? null : formfield_13.arialabel" [textContent]="formfield_13.displayname"> </label>
+                            <div [ngClass]="formfield_13.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_13.viewmodewidget === 'default' || formfield_13.widgettype === 'upload'" [innerHTML]="formfield_13.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_3.isUpdateMode && formfield_13.viewmodewidget !== 'default'" formControlName="expiryDate"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="expiryDate_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_13.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_13._control?.invalid && formfield_13._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_13.hint"></p> }
+                                @if (formfield_13._control?.invalid && formfield_13._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_13.validationmessage" id="wmform-field-error-d335-167a-eb43">
+                                                    <span aria-hidden="true" [textContent]="formfield_13.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn73">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_14="wmFormField" widgettype="text" [hidden]="!formfield_14.show"  name="cvv" displayname="CVV" key="cvv" type="string" show="true" required="true" __validationId="wmform-field-error-d4b9-7629-6162" __widgetType="text" placeholder="Enter value">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_14.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_14._control?.invalid && formfield_14._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_14.required}" [attr.aria-label]="formfield_14.displayname ? null : formfield_14.arialabel" [textContent]="formfield_14.displayname"> </label>
+                            <div [ngClass]="formfield_14.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_14.viewmodewidget === 'default' || formfield_14.widgettype === 'upload'" [innerHTML]="formfield_14.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_3.isUpdateMode && formfield_14.viewmodewidget !== 'default'" formControlName="cvv"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="cvv_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_14.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_14._control?.invalid && formfield_14._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_14.hint"></p> }
+                                @if (formfield_14._control?.invalid && formfield_14._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_14.validationmessage" id="wmform-field-error-d4b9-7629-6162">
+                                                    <span aria-hidden="true" [textContent]="formfield_14.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow48">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn71">
+                              <div data-role="form-field" [formGroup]="form_3.ngform" wmFormField wmCaptionPosition #formfield_15="wmFormField" widgettype="checkbox" [hidden]="!formfield_15.show"  name="rememberChoice" readonly="false" displayname="Remember Choice" key="rememberChoice" type="string" show="true" placeholder __validationId="wmform-field-error-222f-448f-f0b3" __widgetType="checkbox">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_3.captionposition}}" widget="checkbox">
+                            <label [hidden]="!formfield_15.displayname" class="app-label control-label formfield-label {{form_3._captionClass}}"
+                                        [ngStyle]="{width: form_3.captionsize}" [ngClass]="{'text-danger': formfield_15._control?.invalid && formfield_15._control?.touched && form_3.isUpdateMode,
+                                         required: form_3.isUpdateMode && formfield_15.required}" [attr.aria-label]="formfield_15.displayname ? null : formfield_15.arialabel" [textContent]="formfield_15.displayname"> </label>
+                            <div [ngClass]="formfield_15.displayname ? form_3._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_3.isUpdateMode || formfield_15.viewmodewidget === 'default' || formfield_15.widgettype === 'upload'" [innerHTML]="formfield_15.getCaption()"></span>
+                                <div wmCheckbox [class.hidden]="!form_3.isUpdateMode && formfield_15.viewmodewidget !== 'default'" formControlName="rememberChoice"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="rememberChoice_formWidget"   show.bind="true"></div>
+                                @if(formfield_15.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_15._control?.invalid && formfield_15._control?.touched) && form_3.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_15.hint"></p> }
+                                @if (formfield_15._control?.invalid && formfield_15._control?.touched && form_3.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_15.validationmessage" id="wmform-field-error-222f-448f-f0b3">
+                                                    <span aria-hidden="true" [textContent]="formfield_15.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              </div>
+                              </form>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow49">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn74">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container18" *wmShowInDevice="'md,lg'">
+                              <p wmLabel #wm_label29="wmLabel"  class="p media-heading" caption="Total" fontsize="1.143" fontunit="em" name="labelCartTotal" type="p"></p> <p wmLabel #wm_label30="wmLabel"  class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.price | toCurrency: &apos;$&apos;: &apos;2&apos;" fontsize="1.143" fontunit="em" name="labelCartTotalVal" type="p"></p>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn75"></div>
+                              </div>
+                            </div>
+                        </ng-template></form>
+                        <ng-template #wizardAction><div wmWizardAction  name="wizardaction_wizardBroadband">
+                            <a wmAnchor #wm_anchor4="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor4.arialabel || (wm_anchor4.badgevalue ? wm_anchor4.caption + ' ' + wm_anchor4.badgevalue : wm_anchor4.caption) || null"  class="app-wizard-skip" caption="Skip »" show.bind="skippable()" click.event="skip()" name="skipStep_wizardBroadband"></a>
+                            <div wmContainer partialContainer wmSmoothscroll="false"  class="app-wizard-actions-right" name="container_wizardBroadband">
+                              <button wmButton #wm_button3="wmButton" [attr.aria-label]="wm_button3.arialabel || (wm_button3.badgevalue ? wm_button3.caption + ' ' + wm_button3.badgevalue : wm_button3.caption) || null"  class="btn-default app-wizard-cancel" type="button" caption.bind="cancelbtnlabel()" show.bind="cancelable()" click.event="cancel()" name="cancelBtn_wizardBroadband"></button><button wmButton #wm_button4="wmButton" [attr.aria-label]="wm_button4.arialabel || (wm_button4.badgevalue ? wm_button4.caption + ' ' + wm_button4.badgevalue : wm_button4.caption) || null"  class="btn-default app-wizard-previous" type="button" iconclass="wi wi-chevron-left" caption.bind="previousbtnlabel()" show.bind="hasPreviousStep()" click.event="previous()" disabled.bind="disablePrevious()" name="previousBtn_wizardBroadband"></button><button wmButton #wm_button5="wmButton" [attr.aria-label]="wm_button5.arialabel || (wm_button5.badgevalue ? wm_button5.caption + ' ' + wm_button5.badgevalue : wm_button5.caption) || null"  class="btn-primary app-wizard-next" type="button" iconclass="wi wi-chevron-right" iconposition="right" caption.bind="nextbtnlabel()" show.bind="hasNextStep()" click.event="next()" disabled.bind="disableNext()" name="nextBtn_wizardBroadband"></button><button wmButton #wm_button6="wmButton" [attr.aria-label]="wm_button6.arialabel || (wm_button6.badgevalue ? wm_button6.caption + ' ' + wm_button6.badgevalue : wm_button6.caption) || null"  class="btn-success app-wizard-done" type="button" iconclass="wi wi-check" caption.bind="donebtnlabel()" show.bind="hasNoNextStep()" click.event="done()" disabled.bind="disableDone()" name="doneBtn_wizardBroadband"></button>
+                            </div>
+                        </div></ng-template>
+                    </div>
+                    <div wmWizard #wm_wizard_ref_2="wmWizard"  stepstyle="justified" class="number" cancel.event="wizardBroadbandCancel(widget, steps)" cancelable="false" show="true" actionsalignment="right" previousbtnlabel="Back" nextbtnlabel="Continue" donebtnlabel="Continue" done.event="Widgets.dialogConfirmOrder.open()" defaultstep="null" name="wizardBroadbandMobile" *wmShowInDevice="'xs,sm'">
+                        <form wmWizardStep partialContainer #wizard_step_id_5="wmWizardStep"  title="Price Paln" show="true" name="wizardstep5">
+                       <ng-template [ngIf]="wizard_step_id_5.isInitialized">
+                            <div wmList wmLiveActions  listclass="list-group app-horizontal-list" template="true" template-name="Business Card" itemsperrow="xs-1 sm-2 md-3 lg-3" class="media-list active-list plans-list" statehandler="none" dataset.bind="Variables.wsGetBroadbandPlan.dataSet.content" navigation="On-Demand" paginationclass="btn-default" itemclass="list-group-item col-xs-12 col-sm-4 col-md-4 col-lg-4" direction="horizontal" name="listPlansMobile" datasource.bind="Variables.wsGetBroadbandPlan">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="plan-header" name="container21" height="360px" overflow="auto" bordercolor="rgba(88,70,223,0.1)" borderstyle="solid" borderwidth="0px 0px 1px 0px">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container28" horizontalalign="center" show="false">
+                              <p wmLabel #wm_label31="wmLabel"  caption="Recommended" show.bind="item.isRecommended ===true" class="highlight label-highlight" name="label43" required="true" paddingright="0.5em" paddingleft="0.5em" type="p"></p>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  name="container29">
+                              <div wmLinearLayout  direction="column" spacing="4" name="linearlayout8">
+                              <div wmLinearLayoutItem  name="linearlayoutitem17">
+                              <div wmLinearLayout  direction="column" name="linearlayout9" spacing="4">
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem20">
+                              <p wmLabel #wm_label32="wmLabel"  caption.bind="item.name" class="text-uppercase font-bold text-muted" name="label44_1" type="p"></p>
+                              </div>
+                              <div wmLinearLayoutItem  name="linearlayoutitem23" flexgrow="1">
+                              <div wmLinearLayout  direction="row" name="linearlayout5_1" verticalalign="bottom" horizontalalign="left" spacing="4">
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem12">
+                              <h1 wmLabel #wm_label33="wmLabel"  caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h1 font-semibold" name="label45_1" marginbottom="-10px" type="h1"></h1>
+                              </div>
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem13">
+                              <p wmLabel #wm_label34="wmLabel"  caption="Taxes &amp; Fee included" class="small text-muted-3" name="label46_1" fontsize="13" margintop="0px" marginbottom="0px" type="p"></p>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              <div wmLinearLayoutItem  name="linearlayoutitem14" flexgrow="0"></div>
+                              </div>
+                              <h4 wmLabel #wm_label35="wmLabel"  caption.bind="item.tag" class="h4" name="label47_1" margintop="6px" marginbottom="6px" type="h4"></h4> <h6 wmLabel #wm_label36="wmLabel"  caption.bind="item.description" class="save-label h6 font-semibold" name="label48" width="100%" margin="0px" type="h6"></h6>
+                              </div>
+                              <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" statehandler="URL" dataset.bind="item.broadbandPlanFeatureses" navigation="None" disableitem="true" name="list6" datasetboundexpr="Widgets.listPlansMobile.currentItem.broadbandPlanFeatureses" paddingtop="24px">
+                              <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                              <div wmLinearLayout  direction="row" spacing="8" name="linearlayout5" horizontalalign="center" verticalalign="center">
+                              <div wmLinearLayoutItem  name="linearlayoutitem15">
+                              <img wmPicture #wm_picture2="wmPicture" [alt]="wm_picture2.alttext" wmImageCache="true" [attr.aria-label]="wm_picture2.arialabel || 'Image'"  resizemode="contain" name="picture4" width="24px" height="24px" picturesource="resources/images/imagelists/data.png">
+                              </div>
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem16">
+                              <div wmLinearLayout  direction="column" name="linearlayout6" spacing="4">
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem18">
+                              <h5 wmLabel #wm_label37="wmLabel"  class="h5 font-semibold" caption.bind="item.feature" fontunit="em" name="label49" marginbottom="-4px" type="h5"></h5>
+                              </div>
+                              <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem19">
+                              <h6 wmLabel #wm_label38="wmLabel"  caption.bind="item.description" class="h6 text-muted-3" name="label50" type="h6"></h6>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </ng-template>
+                              </div>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="plan-body" name="container24">
+                              <h5 wmLabel #wm_label39="wmLabel"  caption="Physical Broadband equipment inc." class="h5" name="label51" margintop="20px" marginbottom="20px" type="h5"></h5>
+                              </div>
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="plan-footer" name="container25_1">
+                              <button wmButton #wm_button7="wmButton" [attr.aria-label]="wm_button7.arialabel || (wm_button7.badgevalue ? wm_button7.caption + ' ' + wm_button7.badgevalue : wm_button7.caption) || null"  class="select-btn btn-block" caption.bind="&apos;Add &apos;+item.name" type="button" iconclass click.event="buttonAddPlanMobileClick($event, widget, item, currentItemWidgets)" name="buttonAddPlanMobile"></button> <button wmButton #wm_button8="wmButton" [attr.aria-label]="wm_button8.arialabel || (wm_button8.badgevalue ? wm_button8.caption + ' ' + wm_button8.badgevalue : wm_button8.caption) || null"  class="select-btn btn-block" caption.bind="&apos;Remove &apos;+item.name" type="button" iconclass click.event="buttonRemovePlanMobileClick($event, widget, item, currentItemWidgets)" show="false" name="buttonRemovePlanMobile"></button>
+                              </div>
+                              </ng-template>
+                            </div>
+                        </ng-template></form>
+                        <form wmWizardStep partialContainer #wizard_step_id_6="wmWizardStep"  title="Address" name="wizardstep7">
+                       <ng-template [ngIf]="wizard_step_id_6.isInitialized">
+                            <form wmForm data-role=""  #form_4 ngNativeValidate [formGroup]="form_4.ngform" [noValidate]="form_4.validationtype !== 'html'"
+                    class="" [class]="form_4.captionAlignClass" [autocomplete]="form_4.autocomplete ? 'on' : 'off'" captionposition=top  errormessage captionposition="top" title enctype="application/x-www-form-urlencoded" method="post" dataset.bind="Variables.FlankerAddressController.dataSet" captionalign="left" name="AddressControllerForm1" datasource.bind="Variables.FlankerAddressController" numberOfFields="7">
+                        
+                              <div wmLayoutGrid  columns="2" name="layoutgrid19">
+                              <div wmLayoutGridRow  name="gridrow53_2">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn87">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_16="wmFormField" widgettype="checkbox" [hidden]="!formfield_16.show"  show="true" type="boolean" placeholder caption="Same Address As Primary Address" name="form_field35" key="form_field35" __validationId="wmform-field-error-7cb6-3659-c09d" __widgetType="checkbox">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="checkbox">
+                            <label [hidden]="!formfield_16.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_16._control?.invalid && formfield_16._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_16.required}" [attr.aria-label]="formfield_16.displayname ? null : formfield_16.arialabel" [textContent]="formfield_16.displayname"> </label>
+                            <div [ngClass]="formfield_16.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_16.viewmodewidget === 'default' || formfield_16.widgettype === 'upload'" [innerHTML]="formfield_16.getCaption()"></span>
+                                <div wmCheckbox [class.hidden]="!form_4.isUpdateMode && formfield_16.viewmodewidget !== 'default'" formControlName="form_field35"  click.event="form_field35Click($event, widget)" focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field35_formWidget"   show.bind="true"></div>
+                                @if(formfield_16.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_16._control?.invalid && formfield_16._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_16.hint"></p> }
+                                @if (formfield_16._control?.invalid && formfield_16._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_16.validationmessage" id="wmform-field-error-7cb6-3659-c09d">
+                                                    <span aria-hidden="true" [textContent]="formfield_16.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn88"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow50_2">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn81">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_17="wmFormField" widgettype="text" [hidden]="!formfield_17.show"  name="addressLine1" readonly="false" displayname="Address Line1" key="addressLine1" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-bbed-0ce9-6675" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_17.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_17._control?.invalid && formfield_17._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_17.required}" [attr.aria-label]="formfield_17.displayname ? null : formfield_17.arialabel" [textContent]="formfield_17.displayname"> </label>
+                            <div [ngClass]="formfield_17.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_17.viewmodewidget === 'default' || formfield_17.widgettype === 'upload'" [innerHTML]="formfield_17.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_4.isUpdateMode && formfield_17.viewmodewidget !== 'default'" formControlName="addressLine1"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="addressLine1_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_17.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_17._control?.invalid && formfield_17._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_17.hint"></p> }
+                                @if (formfield_17._control?.invalid && formfield_17._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_17.validationmessage" id="wmform-field-error-bbed-0ce9-6675">
+                                                    <span aria-hidden="true" [textContent]="formfield_17.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn82_1">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_18="wmFormField" widgettype="text" [hidden]="!formfield_18.show"  name="addressLine2" readonly="false" displayname="Address Line2" key="addressLine2" type="string" show="true" inputtype="text" placeholder="Enter value" __validationId="wmform-field-error-c736-103c-463b" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_18.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_18._control?.invalid && formfield_18._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_18.required}" [attr.aria-label]="formfield_18.displayname ? null : formfield_18.arialabel" [textContent]="formfield_18.displayname"> </label>
+                            <div [ngClass]="formfield_18.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_18.viewmodewidget === 'default' || formfield_18.widgettype === 'upload'" [innerHTML]="formfield_18.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_4.isUpdateMode && formfield_18.viewmodewidget !== 'default'" formControlName="addressLine2"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="addressLine2_formWidget"    type="text"  show.bind="true"></wm-input>
+                                @if(formfield_18.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_18._control?.invalid && formfield_18._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_18.hint"></p> }
+                                @if (formfield_18._control?.invalid && formfield_18._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_18.validationmessage" id="wmform-field-error-c736-103c-463b">
+                                                    <span aria-hidden="true" [textContent]="formfield_18.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow51_1">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn83">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_19="wmFormField" widgettype="text" [hidden]="!formfield_19.show"  name="city" readonly="false" displayname="City" key="city" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-bdc9-634d-3b3d" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_19.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_19._control?.invalid && formfield_19._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_19.required}" [attr.aria-label]="formfield_19.displayname ? null : formfield_19.arialabel" [textContent]="formfield_19.displayname"> </label>
+                            <div [ngClass]="formfield_19.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_19.viewmodewidget === 'default' || formfield_19.widgettype === 'upload'" [innerHTML]="formfield_19.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_4.isUpdateMode && formfield_19.viewmodewidget !== 'default'" formControlName="city"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="city_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_19.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_19._control?.invalid && formfield_19._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_19.hint"></p> }
+                                @if (formfield_19._control?.invalid && formfield_19._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_19.validationmessage" id="wmform-field-error-bdc9-634d-3b3d">
+                                                    <span aria-hidden="true" [textContent]="formfield_19.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn84_1">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_20="wmFormField" widgettype="select" [hidden]="!formfield_20.show"  name="states" readonly="false" displayname="States" key="states" type="list" show="true" placeholder="Select value" dataset.bind="Variables.wsGetStates.dataSet" datafield="id" displayfield="name" required="true" datasource.bind="Variables.wsGetStates" __validationId="wmform-field-error-c970-c2db-c045" __widgetType="select">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="select">
+                            <label [hidden]="!formfield_20.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_20._control?.invalid && formfield_20._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_20.required}" [attr.aria-label]="formfield_20.displayname ? null : formfield_20.arialabel" [textContent]="formfield_20.displayname"> </label>
+                            <div [ngClass]="formfield_20.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_20.viewmodewidget === 'default' || formfield_20.widgettype === 'upload'" [innerHTML]="formfield_20.getCaption()"></span>
+                                <wm-select required=true [class.hidden]="!form_4.isUpdateMode && formfield_20.viewmodewidget !== 'default'" formControlName="states"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="states_formWidget"  show.bind="true"></wm-select>
+                                @if(formfield_20.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_20._control?.invalid && formfield_20._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_20.hint"></p> }
+                                @if (formfield_20._control?.invalid && formfield_20._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_20.validationmessage" id="wmform-field-error-c970-c2db-c045">
+                                                    <span aria-hidden="true" [textContent]="formfield_20.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow52">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn85">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_21="wmFormField" widgettype="text" [hidden]="!formfield_21.show"  name="zipCode" readonly="false" displayname="Zip Code" key="zipCode" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-7db7-634b-eed8" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_21.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_21._control?.invalid && formfield_21._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_21.required}" [attr.aria-label]="formfield_21.displayname ? null : formfield_21.arialabel" [textContent]="formfield_21.displayname"> </label>
+                            <div [ngClass]="formfield_21.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_21.viewmodewidget === 'default' || formfield_21.widgettype === 'upload'" [innerHTML]="formfield_21.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_4.isUpdateMode && formfield_21.viewmodewidget !== 'default'" formControlName="zipCode"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="zipCode_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_21.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_21._control?.invalid && formfield_21._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_21.hint"></p> }
+                                @if (formfield_21._control?.invalid && formfield_21._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_21.validationmessage" id="wmform-field-error-7db7-634b-eed8">
+                                                    <span aria-hidden="true" [textContent]="formfield_21.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn86">
+                              <div data-role="form-field" [formGroup]="form_4.ngform" wmFormField wmCaptionPosition #formfield_22="wmFormField" widgettype="text" [hidden]="!formfield_22.show"  name="country" readonly="false" displayname="Country" key="country" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" __validationId="wmform-field-error-d018-38e9-5e3b" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_4.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_22.displayname" class="app-label control-label formfield-label {{form_4._captionClass}}"
+                                        [ngStyle]="{width: form_4.captionsize}" [ngClass]="{'text-danger': formfield_22._control?.invalid && formfield_22._control?.touched && form_4.isUpdateMode,
+                                         required: form_4.isUpdateMode && formfield_22.required}" [attr.aria-label]="formfield_22.displayname ? null : formfield_22.arialabel" [textContent]="formfield_22.displayname"> </label>
+                            <div [ngClass]="formfield_22.displayname ? form_4._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_4.isUpdateMode || formfield_22.viewmodewidget === 'default' || formfield_22.widgettype === 'upload'" [innerHTML]="formfield_22.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_4.isUpdateMode && formfield_22.viewmodewidget !== 'default'" formControlName="country"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="country_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_22.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_22._control?.invalid && formfield_22._control?.touched) && form_4.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_22.hint"></p> }
+                                @if (formfield_22._control?.invalid && formfield_22._control?.touched && form_4.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_22.validationmessage" id="wmform-field-error-d018-38e9-5e3b">
+                                                    <span aria-hidden="true" [textContent]="formfield_22.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              </div>
+                            </form>
+                        </ng-template></form>
+                        <form wmWizardStep partialContainer #wizard_step_id_7="wmWizardStep"  title="Payment" load.event="wizardstepPaymentLoad(widget, stepIndex)" name="wizardstep8">
+                       <ng-template [ngIf]="wizard_step_id_7.isInitialized">
+                            <div wmLayoutGrid  name="layoutgrid20">
+                              <div wmLayoutGridRow  name="gridrow53_1">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn93"></div> <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn94_1"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow54">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn95_1">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  *wmShowInDevice="'md,lg'" name="container33">
+                              <div wmLayoutGrid  name="layoutgrid21">
+                              <div wmLayoutGridRow  name="gridrow55">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn96_1">
+                              <p wmLabel #wm_label40="wmLabel"  caption="Order Details" name="label65" type="p"></p>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn97_1"></div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow56">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn98">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container34" paddingleft="1.25em">
+                              <p wmLabel #wm_label41="wmLabel"  class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.name" fontsize="1.143" fontunit="em" name="label66" type="p"></p> <p wmLabel #wm_label42="wmLabel"  caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.tag" class="p text-muted" name="label67" type="p"></p>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn99">
+                              <p wmLabel #wm_label43="wmLabel"  class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.price | toCurrency: &apos;$&apos;: &apos;2&apos;" fontsize="1.143" fontunit="em" name="label68" type="p"></p>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn100">
+                              <form wmForm data-role=""  #form_5 ngNativeValidate [formGroup]="form_5.ngform" [noValidate]="form_5.validationtype !== 'html'"
+                    class="" [class]="form_5.captionAlignClass" [autocomplete]="form_5.autocomplete ? 'on' : 'off'" captionposition=top  errormessage captionposition="top" title enctype="application/x-www-form-urlencoded" method="post" dataset.bind="Variables.stvPaymentFormFieldDetails.dataSet" captionalign="left" name="form5" datasource.bind="Variables.stvPaymentFormFieldDetails" numberOfFields="6">
+                        
+                              <div wmLayoutGrid  columns="1" name="layoutgrid22">
+                              <div wmLayoutGridRow  name="gridrow57">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn101">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_23="wmFormField" widgettype="switch" [hidden]="!formfield_23.show"  readonly="false" displayname="Paymnet Type" type="string" show="true" placeholder dataset="Card, Paypal" datafield="All Fields" defaultvalue="Card" name="form_field23" key="form_field23" __validationId="wmform-field-error-a12a-252c-ab02" __widgetType="switch">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="switch">
+                            <label [hidden]="!formfield_23.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_23._control?.invalid && formfield_23._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_23.required}" [attr.aria-label]="formfield_23.displayname ? null : formfield_23.arialabel" [textContent]="formfield_23.displayname"> </label>
+                            <div [ngClass]="formfield_23.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_23.viewmodewidget === 'default' || formfield_23.widgettype === 'upload'" [innerHTML]="formfield_23.getDisplayExpr()"></span>
+                                <div wmSwitch [class.hidden]="!form_5.isUpdateMode && formfield_23.viewmodewidget !== 'default'" formControlName="form_field23"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field23_formWidget"  show.bind="true"></div>
+                                @if(formfield_23.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_23._control?.invalid && formfield_23._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_23.hint"></p> }
+                                @if (formfield_23._control?.invalid && formfield_23._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_23.validationmessage" id="wmform-field-error-a12a-252c-ab02">
+                                                    <span aria-hidden="true" [textContent]="formfield_23.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow58">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn102">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_24="wmFormField" widgettype="text" [hidden]="!formfield_24.show"  readonly="false" displayname="Cardholder Name" type="string" show="true" inputtype="text" placeholder="Enter value" required="true" name="form_field24" key="form_field24" __validationId="wmform-field-error-1657-bfbe-45d1" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_24.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_24._control?.invalid && formfield_24._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_24.required}" [attr.aria-label]="formfield_24.displayname ? null : formfield_24.arialabel" [textContent]="formfield_24.displayname"> </label>
+                            <div [ngClass]="formfield_24.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_24.viewmodewidget === 'default' || formfield_24.widgettype === 'upload'" [innerHTML]="formfield_24.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_5.isUpdateMode && formfield_24.viewmodewidget !== 'default'" formControlName="form_field24"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field24_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_24.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_24._control?.invalid && formfield_24._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_24.hint"></p> }
+                                @if (formfield_24._control?.invalid && formfield_24._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_24.validationmessage" id="wmform-field-error-1657-bfbe-45d1">
+                                                    <span aria-hidden="true" [textContent]="formfield_24.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow59">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn103">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_25="wmFormField" widgettype="text" [hidden]="!formfield_25.show"  readonly="false" displayname="Card Number" type="string" show="true" inputtype="text" placeholder required="true" displayformat="9999 9999 9999 9999" name="form_field25" key="form_field25" __validationId="wmform-field-error-0b1d-cb79-aac1" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_25.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_25._control?.invalid && formfield_25._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_25.required}" [attr.aria-label]="formfield_25.displayname ? null : formfield_25.arialabel" [textContent]="formfield_25.displayname"> </label>
+                            <div [ngClass]="formfield_25.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_25.viewmodewidget === 'default' || formfield_25.widgettype === 'upload'" [innerHTML]="formfield_25.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_5.isUpdateMode && formfield_25.viewmodewidget !== 'default'" formControlName="form_field25"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field25_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_25.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_25._control?.invalid && formfield_25._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_25.hint"></p> }
+                                @if (formfield_25._control?.invalid && formfield_25._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_25.validationmessage" id="wmform-field-error-0b1d-cb79-aac1">
+                                                    <span aria-hidden="true" [textContent]="formfield_25.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow60">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn104">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_26="wmFormField" widgettype="text" [hidden]="!formfield_26.show"  displayname="Expiry Date" type="string" show="true" inputtype="text" placeholder required="true" displayformat="99/99" name="form_field26" key="form_field26" __validationId="wmform-field-error-f187-6505-ca80" __widgetType="text">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_26.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_26._control?.invalid && formfield_26._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_26.required}" [attr.aria-label]="formfield_26.displayname ? null : formfield_26.arialabel" [textContent]="formfield_26.displayname"> </label>
+                            <div [ngClass]="formfield_26.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_26.viewmodewidget === 'default' || formfield_26.widgettype === 'upload'" [innerHTML]="formfield_26.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_5.isUpdateMode && formfield_26.viewmodewidget !== 'default'" formControlName="form_field26"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field26_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_26.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_26._control?.invalid && formfield_26._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_26.hint"></p> }
+                                @if (formfield_26._control?.invalid && formfield_26._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_26.validationmessage" id="wmform-field-error-f187-6505-ca80">
+                                                    <span aria-hidden="true" [textContent]="formfield_26.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn105">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_27="wmFormField" widgettype="text" [hidden]="!formfield_27.show"  displayname="CVV" type="string" show="true" required="true" name="form_field27" key="form_field27" __validationId="wmform-field-error-d263-5f06-cc08" __widgetType="text" placeholder="Enter value">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="text">
+                            <label [hidden]="!formfield_27.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_27._control?.invalid && formfield_27._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_27.required}" [attr.aria-label]="formfield_27.displayname ? null : formfield_27.arialabel" [textContent]="formfield_27.displayname"> </label>
+                            <div [ngClass]="formfield_27.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_27.viewmodewidget === 'default' || formfield_27.widgettype === 'upload'" [innerHTML]="formfield_27.getCaption()"></span>
+                                <wm-input [class.hidden]="!form_5.isUpdateMode && formfield_27.viewmodewidget !== 'default'" formControlName="form_field27"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field27_formWidget"   required=true type="text"  show.bind="true"></wm-input>
+                                @if(formfield_27.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_27._control?.invalid && formfield_27._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_27.hint"></p> }
+                                @if (formfield_27._control?.invalid && formfield_27._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_27.validationmessage" id="wmform-field-error-d263-5f06-cc08">
+                                                    <span aria-hidden="true" [textContent]="formfield_27.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow61">
+                              <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn106">
+                              <div data-role="form-field" [formGroup]="form_5.ngform" wmFormField wmCaptionPosition #formfield_28="wmFormField" widgettype="checkbox" [hidden]="!formfield_28.show"  readonly="false" displayname="Remember Choice" type="string" show="true" placeholder name="form_field28" key="form_field28" __validationId="wmform-field-error-e760-ce39-5984" __widgetType="checkbox">
+                        <div class="live-field form-group app-composite-widget clearfix caption-{{form_5.captionposition}}" widget="checkbox">
+                            <label [hidden]="!formfield_28.displayname" class="app-label control-label formfield-label {{form_5._captionClass}}"
+                                        [ngStyle]="{width: form_5.captionsize}" [ngClass]="{'text-danger': formfield_28._control?.invalid && formfield_28._control?.touched && form_5.isUpdateMode,
+                                         required: form_5.isUpdateMode && formfield_28.required}" [attr.aria-label]="formfield_28.displayname ? null : formfield_28.arialabel" [textContent]="formfield_28.displayname"> </label>
+                            <div [ngClass]="formfield_28.displayname ? form_5._widgetClass : 'col-sm-12'">
+                                 <span class="form-control-static app-label"
+                                       [hidden]="form_5.isUpdateMode || formfield_28.viewmodewidget === 'default' || formfield_28.widgettype === 'upload'" [innerHTML]="formfield_28.getCaption()"></span>
+                                <div wmCheckbox [class.hidden]="!form_5.isUpdateMode && formfield_28.viewmodewidget !== 'default'" formControlName="form_field28"  focus.event="_onFocusField($event);" blur.event="_onBlurField($event);" [ngClass]="undefined" #formWidget name="form_field28_formWidget"   show.bind="true"></div>
+                                @if(formfield_28.showPendingSpinner){ <span aria-hidden="true" class="form-field-spinner fa fa-circle-o-notch fa-spin form-control-feedback"></span>}
+                                @if(!(formfield_28._control?.invalid && formfield_28._control?.touched) && form_5.isUpdateMode){ <p class="help-block" aria-hidden="true" role="alert" aria-live="polite" [textContent]="formfield_28.hint"></p> }
+                                @if (formfield_28._control?.invalid && formfield_28._control?.touched && form_5.isUpdateMode) {
+                                                  <p class="help-block text-danger" aria-hidden="false" role="alert" aria-live="assertive" [attr.aria-label]="formfield_28.validationmessage" id="wmform-field-error-e760-ce39-5984">
+                                                    <span aria-hidden="true" [textContent]="formfield_28.validationmessage"></span>
+                                                  </p>}
+                            </div>
+                        </div></div>
+                              </div>
+                              </div>
+                              </div>
+                              </form>
+                              </div>
+                              </div>
+                              <div wmLayoutGridRow  name="gridrow62">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn107">
+                              <div wmContainer partialContainer wmSmoothscroll="false"  *wmShowInDevice="'md,lg'" name="container35">
+                              <p wmLabel #wm_label44="wmLabel"  class="p media-heading" caption="Total" fontsize="1.143" fontunit="em" name="label69" type="p"></p> <p wmLabel #wm_label45="wmLabel"  class="p media-heading" caption.bind="Widgets.GetBroadbandPlanList1.selecteditem.price | toCurrency: &apos;$&apos;: &apos;2&apos;" fontsize="1.143" fontunit="em" name="label70" type="p"></p>
+                              </div>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn108"></div>
+                              </div>
+                            </div>
+                        </ng-template></form>
+                        <ng-template #wizardAction><div wmWizardAction  name="wizardaction_wizardBroadbandMobile">
+                            <a wmAnchor #wm_anchor5="wmAnchor" role="link" data-identifier="anchor" [attr.aria-label]="wm_anchor5.arialabel || (wm_anchor5.badgevalue ? wm_anchor5.caption + ' ' + wm_anchor5.badgevalue : wm_anchor5.caption) || null"  class="app-wizard-skip" caption="Skip »" show.bind="skippable()" click.event="skip()" name="skipStep_wizardBroadbandMobile"></a>
+                            <div wmContainer partialContainer wmSmoothscroll="false"  class="app-wizard-actions-right" name="container_wizardBroadbandMobile">
+                              <button wmButton #wm_button9="wmButton" [attr.aria-label]="wm_button9.arialabel || (wm_button9.badgevalue ? wm_button9.caption + ' ' + wm_button9.badgevalue : wm_button9.caption) || null"  class="btn-default app-wizard-cancel" type="button" caption.bind="cancelbtnlabel()" show.bind="cancelable()" click.event="cancel()" name="cancelBtn_wizardBroadbandMobile"></button><button wmButton #wm_button10="wmButton" [attr.aria-label]="wm_button10.arialabel || (wm_button10.badgevalue ? wm_button10.caption + ' ' + wm_button10.badgevalue : wm_button10.caption) || null"  class="btn-default app-wizard-previous" type="button" iconclass="wi wi-chevron-left" caption.bind="previousbtnlabel()" show.bind="hasPreviousStep()" click.event="previous()" disabled.bind="disablePrevious()" name="previousBtn_wizardBroadbandMobile"></button><button wmButton #wm_button11="wmButton" [attr.aria-label]="wm_button11.arialabel || (wm_button11.badgevalue ? wm_button11.caption + ' ' + wm_button11.badgevalue : wm_button11.caption) || null"  class="btn-primary app-wizard-next" type="button" iconclass="wi wi-chevron-right" iconposition="right" caption.bind="nextbtnlabel()" show.bind="hasNextStep()" click.event="next()" disabled.bind="disableNext()" name="nextBtn_wizardBroadbandMobile"></button><button wmButton #wm_button12="wmButton" [attr.aria-label]="wm_button12.arialabel || (wm_button12.badgevalue ? wm_button12.caption + ' ' + wm_button12.badgevalue : wm_button12.caption) || null"  class="btn-success app-wizard-done" type="button" iconclass="wi wi-check" caption.bind="donebtnlabel()" show.bind="hasNoNextStep()" click.event="done()" disabled.bind="disableDone()" name="doneBtn_wizardBroadbandMobile"></button>
+                            </div>
+                        </div></ng-template>
+                    </div>
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container20" *wmShowInDevice="'xs,sm'" class="col-xs-5  footer-fixed-left">
+                        <h2 wmLabel #wm_label46="wmLabel"  class="h2 font-semibold" caption.bind="selectedPlan.id ? (selectedPlan.price| toCurrency: &apos;$&apos;: &apos;2&apos;) : (0 | toCurrency: &apos;$&apos;: &apos;2&apos;)" fontunit="px" name="label47" *wmShowInDevice="'xs,sm'" type="h2"></h2> <button wmButton #wm_button13="wmButton" [attr.aria-label]="wm_button13.arialabel || (wm_button13.badgevalue ? wm_button13.caption + ' ' + wm_button13.badgevalue : wm_button13.caption) || null"  class="btn-transparent p-0" caption="Order details" type="button" name="button11" click.event="Widgets.dialogOrderDetails.open()" iconclass="wi wi-keyboard-arrow-down" iconposition="right" fontsize="12" *wmShowInDevice="'xs,sm'"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Coverage Check" iconclass name="dialogCoverageSucess" showheader="false" closable="true" class="modal-login" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <div wmLayoutGrid  name="layoutgrid3_1">
+            <div wmLayoutGridRow  name="gridrow7">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn8_1" horizontalalign="center">
+                    <img wmPicture #wm_picture3="wmPicture" [alt]="wm_picture3.alttext" wmImageCache="true" [attr.aria-label]="wm_picture3.arialabel || 'Image'"  resizemode="cover" name="picture2" picturesource="resources/images/imagelists/sucess.png" height="82px" margintop="24px" marginbottom="8px">
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow51_2">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn89" horizontalalign="center">
+                    <h3 wmLabel #wm_label47="wmLabel"  caption="Congratulations" name="labelCoverageSucessDesc" class="h3 font-bold" textalign="center" type="h3"></h3> <h4 wmLabel #wm_label48="wmLabel"  caption="Great news! Your address falls comfortably within our expansive coverage zone." name="label36_1" width="100%" textalign="center" class="h4 text-muted-3" margintop="6px" type="h4"></h4>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow53_3">
+                <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn91_1"></div>
+                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn92_1">
+                    <button wmButton #wm_button14="wmButton" [attr.aria-label]="wm_button14.arialabel || (wm_button14.badgevalue ? wm_button14.caption + ' ' + wm_button14.badgevalue : wm_button14.caption) || null"  class="btn-primary btn-block" caption="Browse Broadbrand Plans" click.event="Widgets.dialogCoverageSucess.close();buttonBrowsePlansClick($event, widget)" name="buttonBrowsePlans" textalign="center" margintop="20px" marginbottom="20px"></button>
+                </div>
+                <div wmLayoutGridColumn  columnwidth="3" name="gridcolumn93_2"></div>
+            </div>
+        </div>
+    </ng-template></div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Payment Confirmation" iconclass name="dialogConfirmOrder" showheader="true" class="modal-login" closable="false" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <div wmLayoutGrid  name="layoutgrid13">
+            <div wmLayoutGridRow  name="gridrow53">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn82" horizontalalign="center">
+                    <h4 wmLabel #wm_label49="wmLabel"  caption.bind="&apos;You will be redirected for OTP verification once you confirm to pay for the following amount&apos;" name="label39" width="100%" textalign="left" class="h4 text-muted-3" paddingright="0.5em" paddingleft="0.5em" margintop="8px" marginbottom="8px" type="h4"></h4> <h1 wmLabel #wm_label50="wmLabel"  caption.bind="getSubTotal(Variables.stvSelectedProduct.dataSet) | toCurrency: &apos;$&apos;: &apos;2&apos;" name="labelAmount" class="h1 font-semibold" textalign="left" width="100%" margintop="12px" marginbottom="12px" type="h1"></h1>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow52_1">
+                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn93_1" class="col-xs-6" paddingtop="10px" paddingright="6px" paddingbottom="10px">
+                    <button wmButton #wm_button15="wmButton" [attr.aria-label]="wm_button15.arialabel || (wm_button15.badgevalue ? wm_button15.caption + ' ' + wm_button15.badgevalue : wm_button15.caption) || null"  class="btn-default  btn-block" caption="Cancel" type="button" name="button7" click.event="Widgets.dialogConfirmOrder.close()"></button>
+                </div>
+                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn94_2" class="col-xs-6" paddingtop="10px" paddingbottom="10px" paddingleft="6px">
+                    <button wmButton #wm_button16="wmButton" [attr.aria-label]="wm_button16.arialabel || (wm_button16.badgevalue ? wm_button16.caption + ' ' + wm_button16.badgevalue : wm_button16.caption) || null"  class="btn-primary  btn-block" caption="Confirm" type="button" name="buttonConfirm" click.event="Variables.swCreateOrder.invoke()"></button>
+                </div>
+            </div>
+        </div>
+    </ng-template></div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="Information" iconclass="wi wi-file-text" name="dialogPaymentSucess" showheader="false" closable="true" class="modal-login" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <div wmLayoutGrid  name="layoutgrid12">
+            <div wmLayoutGridRow  name="gridrow50">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn76" horizontalalign="center">
+                    <img wmPicture #wm_picture4="wmPicture" [alt]="wm_picture4.alttext" wmImageCache="true" [attr.aria-label]="wm_picture4.arialabel || 'Image'"  resizemode="cover" picturesource="resources/images/imagelists/sucess.png" name="picture3" height="82px" margintop="24px" marginbottom="8px">
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow54_1">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn94" horizontalalign="center">
+                    <h3 wmLabel #wm_label51="wmLabel"  caption="Payment Successful!" name="labelPaymnetSucess" class="h3 font-bold" textalign="center" marginbottom="12px" type="h3"></h3> <h4 wmLabel #wm_label52="wmLabel"  name="label36" caption.bind="&apos;Your order was placed successfully!&apos;" width="100%" textalign="center" class="h4 font-medium text-muted-3" type="h4"></h4> <h4 wmLabel #wm_label53="wmLabel"  caption="You can view your order details in the Orders section of your Account page." name="label37" width="100%" textalign="center" class="h4 text-muted-3" marginbottom="10px" type="h4"></h4>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow56_1">
+                <div wmLayoutGridColumn  columnwidth="2" name="gridcolumn96_2"></div>
+                <div wmLayoutGridColumn  columnwidth="8" name="gridcolumn97_2">
+                    <button wmButton #wm_button17="wmButton" [attr.aria-label]="wm_button17.arialabel || (wm_button17.badgevalue ? wm_button17.caption + ' ' + wm_button17.badgevalue : wm_button17.caption) || null"  class="btn-primary btn-block" caption="Go to Orders" type="button" name="buttonViewOrders" click.event="Widgets.dialogPaymentSucess.close();buttonViewOrdersClick($event, widget)" margintop="8px" marginbottom="8px"></button>
+                </div>
+                <div wmLayoutGridColumn  columnwidth="2" name="gridcolumn98_1"></div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow57_1">
+                <div wmLayoutGridColumn  columnwidth="2" name="gridcolumn99_1"></div>
+                <div wmLayoutGridColumn  columnwidth="8" name="gridcolumn100_1">
+                    <button wmButton #wm_button18="wmButton" [attr.aria-label]="wm_button18.arialabel || (wm_button18.badgevalue ? wm_button18.caption + ' ' + wm_button18.badgevalue : wm_button18.caption) || null"  class="btn-link  btn-block" caption="Continue Shopping" type="button" name="buttonContinueShopping" click.event="Widgets.dialogPaymentSucess.close();buttonContinueShoppingClick($event, widget)" margintop="8px" marginbottom="8px"></button>
+                </div>
+                <div wmLayoutGridColumn  columnwidth="2" name="gridcolumn101_1"></div>
+            </div>
+        </div>
+    </ng-template></div>
+    <div wmDialog  dialogtype="design-dialog" modal="true" title="OrderDetails" iconclass name="dialogOrderDetails" aria-modal="true" role="dialog" wm-navigable-element="true"><ng-template #dialogBody>
+        <ng-template #dialogFooter><div wmDialogFooter data-identfier="actions"  name="dialogactions1" show="false">
+            <button wmButton #wm_button19="wmButton" [attr.aria-label]="wm_button19.arialabel || (wm_button19.badgevalue ? wm_button19.caption + ' ' + wm_button19.badgevalue : wm_button19.caption) || null"  class="btn-primary" caption="Close" click.event="closeDialog()" name="button8"></button>
+        </div></ng-template>
+        <div wmLayoutGrid  name="layoutgrid15">
+            <div wmLayoutGridRow  name="gridrow39">
+                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn69_1" horizontalalign="left">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  class="media-body" name="container19" horizontalalign="left" paddingleft="1.25em">
+                        <p wmLabel #wm_label54="wmLabel"  class="p media-heading" caption.bind="selectedPlan.name" fontunit="em" name="label44" width="100%" type="p"></p> <p wmLabel #wm_label55="wmLabel"  caption.bind="selectedPlan.tag" class="p text-muted-3" name="label45" width="100%" type="p"></p>
+                    </div>
+                </div>
+                <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn70_2" horizontalalign="right">
+                    <p wmLabel #wm_label56="wmLabel"  class="p media-heading" caption.bind="selectedPlan.price | toCurrency: &apos;$&apos;: &apos;2&apos;" fontunit="em" name="label46" width="100%" textalign="right" type="p"></p>
+                </div>
+            </div>
+            <div wmLayoutGridRow  name="gridrow58_1">
+                <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn100_2">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container29_1" show.bind="selectedPlan.name">
+                        <div wmLayoutGrid  name="layoutgrid19_1">
+                            <div wmLayoutGridRow  name="gridrow59_1">
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn102_1" horizontalalign="left">
+                              <p wmLabel #wm_label57="wmLabel"  class="p media-heading" caption="Installation Kit" fontunit="em" width="100%" name="label59" type="p"></p>
+                              </div>
+                              <div wmLayoutGridColumn  columnwidth="6" name="gridcolumn103_1" horizontalalign="right">
+                              <p wmLabel #wm_label58="wmLabel"  class="p media-heading" caption.bind="0 | toCurrency: &apos;$&apos;: &apos;2&apos;" fontunit="em" width="100%" name="label60" textalign="right" type="p"></p>
+                              </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </ng-template></div>
+}</ng-container></div>

@@ -1,0 +1,87 @@
+{
+    "compileOnSave": false,
+    "compilerOptions": {
+        "ignoreDeprecations": "6.0",
+        "strict": false,
+        "baseUrl": "./",
+        "downlevelIteration": true,
+        "outDir": "./dist/out-tsc",
+        "sourceMap": true,
+        "declaration": false,
+        "target": "es2022",
+        "module": "es2022",
+        "moduleResolution": "bundler",
+        "esModuleInterop": true,
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+        "typeRoots": [
+            "node_modules/@types"
+        ],
+        "lib": [
+            "es2022",
+            "dom"
+        ],
+        "paths": {
+            "rxjs/observable/throw": [
+                "node_modules/rxjs-compat/_esm2015/observable/throw"
+            ],
+            "rxjs/observable/*": [
+                "node_modules/rxjs-compat/_esm2015/observable/*"
+            ],
+            "rxjs/Observable": [
+                "node_modules/rxjs-compat/_esm2015/Observable"
+            ],
+            "@wm/build-task": [
+                "node_modules/@wavemaker/app-ng-runtime/build-task/"
+            ],
+            "@wm/core": [
+                "node_modules/@wavemaker/app-ng-runtime/core"
+            ],
+            "@wm/components/basic/*": [
+                "node_modules/@wavemaker/app-ng-runtime/components/basic/*"
+            ],
+            "@wm/components/input": [
+                "node_modules/@wavemaker/app-ng-runtime/components/input/default"
+            ],
+            "@wm/components/page": [
+                "node_modules/@wavemaker/app-ng-runtime/components/page/default"
+            ],
+            "@wm/components/dialogs": [
+                "node_modules/@wavemaker/app-ng-runtime/components/dialogs/default"
+            ],
+            "@wm/components/*": [
+                "node_modules/@wavemaker/app-ng-runtime/components/*"
+            ],
+            "@wm/transpiler": [
+                "node_modules/@wavemaker/app-ng-runtime/transpiler"
+            ],
+            "@wm/security": [
+                "node_modules/@wavemaker/app-ng-runtime/security"
+            ],
+            "@swipey": [
+                "node_modules/@wavemaker/app-ng-runtime/swipey"
+            ],
+            "@wm/http": [
+                "node_modules/@wavemaker/app-ng-runtime/http"
+            ],
+            "@wm/oAuth": [
+                "node_modules/@wavemaker/app-ng-runtime/oAuth"
+            ],
+            "@wm/variables": [
+                "node_modules/@wavemaker/app-ng-runtime/variables"
+            ],
+            "@wm/runtime/base": [
+                "node_modules/@wavemaker/app-ng-runtime/runtime/base"
+            ],
+            "@wm/runtime/dynamic": [
+                "node_modules/@wavemaker/app-ng-runtime/runtime/dynamic"
+            ]
+        },
+        "useDefineForClassFields": false
+    },
+    "angularCompilerOptions": {
+        "compilationMode": "full",
+        "fullTemplateTypeCheck": false,
+        "strictTemplates": false
+    }
+}

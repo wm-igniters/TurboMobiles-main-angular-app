@@ -1,0 +1,143 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="layoutgrid1">
+        <div wmLayoutGridRow  name="gridrow1">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="container6" class="clearfix summary-order">
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="containerPhoneDetails" show.bind="phonevarient" *lazyLoad="&apos;phonevarient&apos;" class="summary-order-item phone" deferload="true">
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container7" class="order-item-body">
+                            <img wmPicture #wm_picture13="wmPicture" [alt]="wm_picture13.alttext" wmImageCache="true" [attr.aria-label]="wm_picture13.arialabel || 'Image'"  resizemode="cover" name="picture1" picturesource.bind="phonevarient.phone.baseImage" height="325" width="100%">
+                        </div>
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container8" class="order-item-footer">
+                            <div wmLayoutGrid  name="layoutgrid2">
+                                <div wmLayoutGridRow  name="gridrow6">
+                                    <div wmLayoutGridColumn  columnwidth="7" name="gridcolumn11" horizontalalign="left">
+                                        <p wmLabel #wm_label107="wmLabel"  name="label1" caption.bind="phonevarient.phone.name" class="font-semibold" type="p"></p>
+                                    </div>
+                                    <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn14" horizontalalign="right">
+                                        <p wmLabel #wm_label108="wmLabel"  name="label2" caption.bind="phonevarient.price | toCurrency: &apos;$&apos;: &apos;2&apos;" type="p"></p>
+                                    </div>
+                                </div>
+                                <div wmLayoutGridRow  name="gridrow7">
+                                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn13">
+                                        <span wmIcon  name="icon1" iconclass="fa fa-circle"></span>
+                                        <p wmLabel #wm_label109="wmLabel"  name="label7" caption.bind="phonevarient.phoneColors.color.name" marginleft="8px" type="p"></p>
+                                        <p wmLabel #wm_label110="wmLabel"  name="label8" caption.bind="phonevarient.phoneStorageSizes.storageSizes.size" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container2" class="summary-order-item network" show="true" deferload="true">
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container10" class="order-item-body">
+                            <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="none" dataset.bind="Variables.stvPlanFeatures.dataSet" navigation="Scroll" name="list7" direction="vertical" datasource.bind="Variables.stvPlanFeatures">
+                                <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                    <div wmLayoutGrid  name="layoutgrid13_1">
+                                        <div wmLayoutGridRow  name="gridrow36_1">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn40_1">
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container15" class="media-left">
+                                                    <span wmIcon  name="icon4" iconclass="wmn-network-signal icon-xs"></span>
+                                                </div>
+                                                <div wmContainer partialContainer wmSmoothscroll="false"  name="container16" class="media-body">
+                                                    <p wmLabel #wm_label111="wmLabel"  caption.bind="item.category" name="label12_1" class="font-semibold" type="p"></p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div wmLayoutGridRow  name="gridrow37_1">
+                                            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn41_1">
+                                                <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list dummy-list" datafield="All Fields" statehandler="none" dataset.bind="item.planFeatures" navigation="Scroll" name="list8" datasetboundexpr="Widgets.list7.currentItem.planFeatures">
+                                                    <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container13" class="media-left">
+                                                            <span wmIcon  iconclass="fa fa-circle small" name="icon5"></span>
+                                                        </div>
+                                                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container14" class="media-body">
+                                                            <p wmLabel #wm_label112="wmLabel"  name="label10" caption.bind="item.value" type="p"></p>
+                                                        </div>
+                                                    </ng-template>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </ng-template>
+                            </div>
+                        </div>
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container9" class="order-item-footer">
+                            <div wmLayoutGrid  name="layoutgrid3">
+                                <div wmLayoutGridRow  name="gridrow9">
+                                    <div wmLayoutGridColumn  columnwidth="7" horizontalalign="left" name="gridcolumn16">
+                                        <p wmLabel #wm_label113="wmLabel"  name="label3" caption.bind="priceplan.name" class="font-semibold" type="p"></p>
+                                    </div>
+                                    <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn17" horizontalalign="right">
+                                        <p wmLabel #wm_label114="wmLabel"  name="label4" caption.bind="priceplan.price | toCurrency: &apos;$&apos;: &apos;2&apos;" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div wmContainer partialContainer wmSmoothscroll="false"  name="container3" class="summary-order-item sim">
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container11" class="order-item-body">
+                            <div wmContainer partialContainer wmSmoothscroll="false"  name="container4" horizontalalign="center" class="flex-v-center" height="100%">
+                                <img wmPicture #wm_picture14="wmPicture" [alt]="wm_picture14.alttext" wmImageCache="true" [attr.aria-label]="wm_picture14.arialabel || 'Image'"  resizemode="cover" name="picture2" picturesource.bind="simtype === &quot;esim&quot; ? &quot;resources/images/imagelists/eSim.svg&quot;:&quot;resources/images/imagelists/sim.svg&quot;">
+                                <h4 wmLabel #wm_label115="wmLabel"  name="label11" class="h4" caption.bind="simtype" margintop="8px" marginbottom="12px" type="h4"></h4>
+                            </div>
+                        </div>
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container12" class="order-item-footer">
+                            <div wmLayoutGrid  name="layoutgrid4">
+                                <div wmLayoutGridRow  name="gridrow12">
+                                    <div wmLayoutGridColumn  columnwidth="7" horizontalalign="left" name="gridcolumn20">
+                                        <p wmLabel #wm_label116="wmLabel"  name="label5" caption.bind="simtype" class="font-semibold" type="p"></p>
+                                    </div>
+                                    <div wmLayoutGridColumn  columnwidth="5" name="gridcolumn21" horizontalalign="right">
+                                        <p wmLabel #wm_label117="wmLabel"  name="label6" caption.bind="0  | toCurrency: &apos;$&apos;: &apos;2&apos;" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow2">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3"></div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow3">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn5">
+                <h3 wmLabel #wm_label118="wmLabel"  name="label12" caption="Add Ons" class="h3" margintop="32px" marginbottom="12px" type="h3"></h3>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow4">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn6">
+                <div wmList wmLiveActions  listclass="list-group" itemclass="list-group-item" template="true" template-name="Contact List" itemsperrow="xs-1 sm-4 md-4 lg-4" class="media-list active-list plans-list" statehandler="none" name="addonsDataList" dataset.bind="Variables.stvAddons.dataSet" navigation="Scroll" direction="horizontal" disableitem="true" datasource.bind="Variables.stvAddons">
+                    <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                        <div wmContainer partialContainer wmSmoothscroll="false"  name="container5">
+                            <div wmLayoutGrid  name="layoutgrid7">
+                                <div wmLayoutGridRow  name="gridrow17">
+                                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn22_1" horizontalalign="center">
+                                        <span wmIcon  name="icon3_1" iconclass.bind="item.icon + &quot; icon-md&quot;"></span>
+                                    </div>
+                                </div>
+                                <div wmLayoutGridRow  name="gridrow18">
+                                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn24" horizontalalign="center">
+                                        <p wmLabel #wm_label119="wmLabel"  name="label13" caption.bind="item.name" class="font-base" type="p"></p>
+                                    </div>
+                                </div>
+                                <div wmLayoutGridRow  name="gridrow19">
+                                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn24_1" horizontalalign="center">
+                                        <p wmLabel #wm_label120="wmLabel"  name="label14" caption.bind="item.description" class="font-bold" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div wmLayoutGrid  name="layoutgrid8">
+                                <div wmLayoutGridRow  name="gridrow20">
+                                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn26" horizontalalign="center">
+                                        <h2 wmLabel #wm_label121="wmLabel"  name="label16" caption.bind="item.price | toCurrency: &apos;$&apos;: &apos;2&apos;" class="h2 inline font-base" type="h2"></h2>
+                                        <p wmLabel #wm_label122="wmLabel"  name="label17" caption.bind="&quot;/ &quot; + item.addOnFrequency.name" class="font-medium inline text-muted" type="p"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </ng-template>
+                </div>
+            </div>
+        </div>
+    </div>
+}</ng-container></div>

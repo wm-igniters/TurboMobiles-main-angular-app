@@ -1,0 +1,17 @@
+{
+    "extends": "../tsconfig.json",
+    "compilerOptions": {
+        "outDir": "../out-tsc/app",
+        "types": [
+            "jquery"
+        ],
+        "allowJs": true
+    },
+    "exclude": [
+        "**/*.spec.ts",
+        "app/extensions/formatters.js",
+        "environments/environment.*.ts",
+        "setup-jest.js",
+        "test.ts"
+    ]
+}

@@ -1,0 +1,20 @@
+<div wmPage #wm_page10="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page10.arialabel"  pagetitle="Shop Phones" name="page1">
+    <header wmHeader #wm_header9="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header9.arialabel || 'Page header'"  content="header" name="header1"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1">
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="12" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow1">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                        <ol wmBreadcrumb  dataset.bind="Variables.stvBreadcrumbDataset.dataSet" class="attribute-based" name="breadcrumb1" itemid="id" itemlabel="label" itemicon="icon" itemlink="link" datasource.bind="Variables.stvBreadcrumbDataset"></ol>
+                        <h6 wmLabel #wm_label294="wmLabel"  caption.bind="Variables.wsGetPhoneVariant.dataSet.phone.name" class="h6" name="label2" show="false" type="h6"></h6>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                        <section wmPrefab redrawable data-role="prefab"  prefabname="ShopPhones" name="ShopPhones2" type="Shop Phone" phonevariant.bind="Variables.wsGetPhoneVariant.dataSet" userid.bind="Variables.loggedInUser.dataSet.id" vieworders.event="Actions.goToPage_OrdersList.invoke()" continueshopping.event="Actions.goToPage_Home.invoke()" cancel.event="Actions.goToPage_Home.invoke()" addonsview="Card"></section>
+                    </div>
+                </div>
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+</div>

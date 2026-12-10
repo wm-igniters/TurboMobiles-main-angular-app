@@ -1,0 +1,19 @@
+<div wmPage #wm_page8="wmPage" data-role="pageContainer" [attr.aria-label]="wm_page8.arialabel"  pagetitle="Product List" name="page1">
+    <header wmHeader #wm_header7="wmHeader" partialContainer data-role="page-header" role="banner" [attr.aria-label]="wm_header7.arialabel || 'Page header'"  content="header" name="header1"></header>
+    <main wmContent data-role="page-content" role="main"  name="content1">
+        <div wmPageContent  wmSmoothscroll="false"  columnwidth="12" name="page_content1"><ng-container >@if (compilePageContent) {
+            <div wmLayoutGrid  name="layoutgrid1">
+                <div wmLayoutGridRow  name="gridrow1">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                        <ol wmBreadcrumb  dataset.bind="Variables.stvBreadcrumbDataset.dataSet" class="attribute-based" itemid="id" itemlabel="label" itemicon="icon" itemlink="link" name="breadcrumb1" datasource.bind="Variables.stvBreadcrumbDataset"></ol>
+                    </div>
+                </div>
+                <div wmLayoutGridRow  name="gridrow2">
+                    <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                        <section wmPrefab redrawable data-role="prefab"  prefabname="PhonesList" name="PhonesList1" selectphone.event="PhonesList1Selectphone($event, $data)"></section>
+                    </div>
+                </div>
+            </div>
+        {{onPageContentReady()}}}</ng-container></div>
+    </main>
+</div>

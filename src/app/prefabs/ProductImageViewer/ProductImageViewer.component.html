@@ -1,0 +1,31 @@
+<div wmPrefabContainer  name="prefab_container1" scripts-to-load="node_modules-jquery-ui-ui-widgets-droppable.js,node_modules-jquery-ui-ui-widgets-sortable.js"><ng-container >@if (compileContent) {
+    <div wmLayoutGrid  name="layoutgrid1">
+        <div wmLayoutGridRow  name="gridrow1">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn1">
+                <div wmLinearLayout  direction="row" spacing="4" name="linearlayout1" show="false">
+                    <div wmLinearLayoutItem  name="linearlayoutitem1">
+                        <div wmList wmLiveActions  listclass="list-group" template="true" template-name="Business Card" itemsperrow="xs-1 sm-1 md-1 lg-1" class="list-card thumbnail-list" statehandler="URL" name="GetProductPicturesList1" dataset.bind="Variables.wsGetProductPictures.dataSet.content" navigation="None" selectfirstitem="true" direction="vertical" datasource.bind="Variables.wsGetProductPictures">
+                            <ng-template #listTemplate let-item="item" let-$index="$index" let-itemRef="itemRef" let-$first="$first" let-$last="$last"  let-currentItemWidgets="currentItemWidgets" >
+                                <div wmCard  name="card1">
+                                    <div wmCardContent partialContainer  name="card_content1">
+                                        <img wmPicture #wm_picture19="wmPicture" [alt]="wm_picture19.alttext" wmImageCache="true" [attr.aria-label]="wm_picture19.arialabel || 'Image'"  name="Picture" width="100%" picturesource.bind="item.image" height="100%" class="thumbnail-list-pic">
+                                    </div>
+                                </div>
+                            </ng-template>
+                        </div>
+                    </div>
+                    <div wmLinearLayoutItem  flexgrow="1" name="linearlayoutitem2" horizontalalign="center">
+                        <img wmPicture #wm_picture20="wmPicture" [alt]="wm_picture20.alttext" wmImageCache="true" [attr.aria-label]="wm_picture20.arialabel || 'Image'"  resizemode="contain" name="picture2" picturesource.bind="Widgets.GetProductPicturesList1.selecteditem.image" height="500" class="thumb-original">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div wmLayoutGridRow  name="gridrow2">
+            <div wmLayoutGridColumn  columnwidth="12" name="gridcolumn3">
+                <div wmContainer partialContainer wmSmoothscroll="false"  name="container1" horizontalalign="center" height="500px">
+                    <div wmSpinner #wm_spinner1="wmSpinner" role="alert" [attr.aria-label]="wm_spinner1.arialabel || 'Loading...'" aria-live="assertive" aria-busy="true"  show="true" name="spinner1" servicevariabletotrack="wsGetProductPictures"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+}</ng-container></div>
